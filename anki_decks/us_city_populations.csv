@@ -25,7 +25,7 @@ Most Populous"
 US_CITY_POPULATIONS_0007,"US City Populations (2025)
 Oklahoma
 720,000
-Most Populous + Capital",Oklahoma City
+Most Populous",Oklahoma City
 US_CITY_POPULATIONS_0008,"US City Populations (2025)
 Oklahoma City","Oklahoma
 720,000
@@ -73,7 +73,7 @@ Most Populous"
 US_CITY_POPULATIONS_0019,"US City Populations (2025)
 Arizona
 1.7 million
-Most Populous + Capital",Phoenix
+Most Populous",Phoenix
 US_CITY_POPULATIONS_0020,"US City Populations (2025)
 Phoenix","Arizona
 1.7 million
@@ -81,7 +81,7 @@ Most Populous + Capital"
 US_CITY_POPULATIONS_0021,"US City Populations (2025)
 Colorado
 740,000
-Most Populous + Capital",Denver
+Most Populous",Denver
 US_CITY_POPULATIONS_0022,"US City Populations (2025)
 Denver","Colorado
 740,000
@@ -89,7 +89,7 @@ Most Populous + Capital"
 US_CITY_POPULATIONS_0023,"US City Populations (2025)
 Indiana
 900,000
-Most Populous + Capital",Indianapolis
+Most Populous",Indianapolis
 US_CITY_POPULATIONS_0024,"US City Populations (2025)
 Indianapolis","Indiana
 900,000
@@ -97,18 +97,18 @@ Most Populous + Capital"
 US_CITY_POPULATIONS_0025,"US City Populations (2025)
 Massachusetts
 670,000
-Most Populous + Capital",Boston
+Most Populous",Boston
 US_CITY_POPULATIONS_0026,"US City Populations (2025)
 Boston","Massachusetts
 670,000
 Most Populous + Capital"
 US_CITY_POPULATIONS_0027,"US City Populations (2025)
 Puerto Rico
-340,000
-Most Populous + Capital",San Juan
+330,000
+Most Populous",San Juan
 US_CITY_POPULATIONS_0028,"US City Populations (2025)
 San Juan","Puerto Rico
-340,000
+330,000
 Most Populous + Capital"
 US_CITY_POPULATIONS_0029,"US City Populations (2025)
 Vermont
@@ -121,7 +121,7 @@ Most Populous"
 US_CITY_POPULATIONS_0031,"US City Populations (2025)
 District of Columbia
 690,000
-Most Populous + Capital","Washington, D.C."
+Most Populous","Washington, D.C."
 US_CITY_POPULATIONS_0032,"US City Populations (2025)
 Washington, D.C.","District of Columbia
 690,000
@@ -129,7 +129,7 @@ Most Populous + Capital"
 US_CITY_POPULATIONS_0033,"US City Populations (2025)
 Ohio
 940,000
-Most Populous + Capital",Columbus
+Most Populous",Columbus
 US_CITY_POPULATIONS_0034,"US City Populations (2025)
 Columbus","Ohio
 940,000
@@ -161,7 +161,7 @@ Most Populous"
 US_CITY_POPULATIONS_0041,"US City Populations (2025)
 Hawaii
 340,000
-Most Populous + Capital",Honolulu
+Most Populous",Honolulu
 US_CITY_POPULATIONS_0042,"US City Populations (2025)
 Honolulu","Hawaii
 340,000
@@ -169,7 +169,7 @@ Most Populous + Capital"
 US_CITY_POPULATIONS_0043,"US City Populations (2025)
 Idaho
 240,000
-Most Populous + Capital",Boise
+Most Populous",Boise
 US_CITY_POPULATIONS_0044,"US City Populations (2025)
 Boise","Idaho
 240,000
@@ -209,7 +209,7 @@ Most Populous"
 US_CITY_POPULATIONS_0053,"US City Populations (2025)
 Rhode Island
 200,000
-Most Populous + Capital",Providence
+Most Populous",Providence
 US_CITY_POPULATIONS_0054,"US City Populations (2025)
 Providence","Rhode Island
 200,000
@@ -233,7 +233,7 @@ Most Populous"
 US_CITY_POPULATIONS_0059,"US City Populations (2025)
 Wyoming
 65,000
-Most Populous + Capital",Cheyenne
+Most Populous",Cheyenne
 US_CITY_POPULATIONS_0060,"US City Populations (2025)
 Cheyenne","Wyoming
 65,000
@@ -241,7 +241,7 @@ Most Populous + Capital"
 US_CITY_POPULATIONS_0061,"US City Populations (2025)
 Arkansas
 210,000
-Most Populous + Capital",Little Rock
+Most Populous",Little Rock
 US_CITY_POPULATIONS_0062,"US City Populations (2025)
 Little Rock","Arkansas
 210,000
@@ -257,7 +257,7 @@ Most Populous"
 US_CITY_POPULATIONS_0065,"US City Populations (2025)
 Georgia
 530,000
-Most Populous + Capital",Atlanta
+Most Populous",Atlanta
 US_CITY_POPULATIONS_0066,"US City Populations (2025)
 Atlanta","Georgia
 530,000
@@ -321,7 +321,7 @@ Most Populous"
 US_CITY_POPULATIONS_0081,"US City Populations (2025)
 Northern Mariana Islands
 48,000
-Most Populous + Capital",Saipan
+Most Populous",Saipan
 US_CITY_POPULATIONS_0082,"US City Populations (2025)
 Saipan","Northern Mariana Islands
 48,000
@@ -329,7 +329,7 @@ Most Populous + Capital"
 US_CITY_POPULATIONS_0083,"US City Populations (2025)
 Tennessee
 720,000
-Most Populous + Capital",Nashville
+Most Populous",Nashville
 US_CITY_POPULATIONS_0084,"US City Populations (2025)
 Nashville","Tennessee
 720,000
@@ -337,7 +337,7 @@ Most Populous + Capital"
 US_CITY_POPULATIONS_0085,"US City Populations (2025)
 Virgin Islands (U.S.)
 18,000
-Most Populous + Capital",Charlotte Amalie
+Most Populous",Charlotte Amalie
 US_CITY_POPULATIONS_0086,"US City Populations (2025)
 Charlotte Amalie","Virgin Islands (U.S.)
 18,000
@@ -360,11 +360,11 @@ Seattle","Washington
 Most Populous"
 US_CITY_POPULATIONS_0091,"US City Populations (2025)
 West Virginia
-50,000
-Most Populous + Capital",Charleston (Smaller)
+45,000
+Most Populous",Charleston (Smaller)
 US_CITY_POPULATIONS_0092,"US City Populations (2025)
 Charleston (Smaller)","West Virginia
-50,000
+45,000
 Most Populous + Capital"
 US_CITY_POPULATIONS_0093,"US City Populations (2025)
 Alabama
@@ -401,7 +401,7 @@ Most Populous"
 US_CITY_POPULATIONS_0101,"US City Populations (2025)
 Iowa
 210,000
-Most Populous + Capital",Des Moines
+Most Populous",Des Moines
 US_CITY_POPULATIONS_0102,"US City Populations (2025)
 Des Moines","Iowa
 210,000
@@ -417,7 +417,7 @@ Most Populous"
 US_CITY_POPULATIONS_0105,"US City Populations (2025)
 Mississippi
 140,000
-Most Populous + Capital",Jackson
+Most Populous",Jackson
 US_CITY_POPULATIONS_0106,"US City Populations (2025)
 Jackson","Mississippi
 140,000
@@ -441,7 +441,7 @@ Most Populous"
 US_CITY_POPULATIONS_0111,"US City Populations (2025)
 Utah
 220,000
-Most Populous + Capital",Salt Lake City
+Most Populous",Salt Lake City
 US_CITY_POPULATIONS_0112,"US City Populations (2025)
 Salt Lake City","Utah
 220,000
@@ -453,7 +453,7 @@ Capital",Juneau
 US_CITY_POPULATIONS_0114,"US City Populations (2025)
 Juneau","Alaska
 30,000
-Capital"
+3rd Most Populous + Capital"
 US_CITY_POPULATIONS_0115,"US City Populations (2025)
 California
 540,000
@@ -461,7 +461,7 @@ Capital",Sacramento
 US_CITY_POPULATIONS_0116,"US City Populations (2025)
 Sacramento","California
 540,000
-Capital"
+6th Most Populous + Capital"
 US_CITY_POPULATIONS_0117,"US City Populations (2025)
 Connecticut
 120,000
@@ -469,7 +469,7 @@ Capital",Hartford
 US_CITY_POPULATIONS_0118,"US City Populations (2025)
 Hartford","Connecticut
 120,000
-Capital"
+4th Most Populous + Capital"
 US_CITY_POPULATIONS_0119,"US City Populations (2025)
 Delaware
 40,000
@@ -477,7 +477,7 @@ Capital",Dover
 US_CITY_POPULATIONS_0120,"US City Populations (2025)
 Dover","Delaware
 40,000
-Capital"
+2nd Most Populous + Capital"
 US_CITY_POPULATIONS_0121,"US City Populations (2025)
 Florida
 200,000
@@ -485,7 +485,7 @@ Capital",Tallahassee
 US_CITY_POPULATIONS_0122,"US City Populations (2025)
 Tallahassee","Florida
 200,000
-Capital"
+Capital + 8th Most Populous"
 US_CITY_POPULATIONS_0123,"US City Populations (2025)
 Illinois
 110,000
@@ -493,7 +493,7 @@ Capital",Springfield
 US_CITY_POPULATIONS_0124,"US City Populations (2025)
 Springfield","Illinois
 110,000
-Capital"
+Capital + 7th Most Populous"
 US_CITY_POPULATIONS_0125,"US City Populations (2025)
 Kansas
 130,000
@@ -501,7 +501,7 @@ Capital",Topeka
 US_CITY_POPULATIONS_0126,"US City Populations (2025)
 Topeka","Kansas
 130,000
-Capital"
+5th Most Populous + Capital"
 US_CITY_POPULATIONS_0127,"US City Populations (2025)
 Kentucky
 30,000
@@ -509,7 +509,7 @@ Capital",Frankfort
 US_CITY_POPULATIONS_0128,"US City Populations (2025)
 Frankfort","Kentucky
 30,000
-Capital"
+Capital + 13th Most Populous"
 US_CITY_POPULATIONS_0129,"US City Populations (2025)
 Louisiana
 220,000
@@ -517,7 +517,7 @@ Capital",Baton Rouge
 US_CITY_POPULATIONS_0130,"US City Populations (2025)
 Baton Rouge","Louisiana
 220,000
-Capital"
+2nd Most Populous + Capital"
 US_CITY_POPULATIONS_0131,"US City Populations (2025)
 Maine
 20,000
@@ -533,7 +533,7 @@ Capital",Annapolis
 US_CITY_POPULATIONS_0134,"US City Populations (2025)
 Annapolis","Maryland
 40,000
-Capital"
+Capital + 7th Most Populous"
 US_CITY_POPULATIONS_0135,"US City Populations (2025)
 Michigan
 110,000
@@ -541,7 +541,7 @@ Capital",Lansing
 US_CITY_POPULATIONS_0136,"US City Populations (2025)
 Lansing","Michigan
 110,000
-Capital"
+Capital + 6th Most Populous"
 US_CITY_POPULATIONS_0137,"US City Populations (2025)
 Minnesota
 310,000
@@ -549,15 +549,15 @@ Capital",Saint Paul
 US_CITY_POPULATIONS_0138,"US City Populations (2025)
 Saint Paul","Minnesota
 310,000
-Capital"
+2nd Most Populous + Capital"
 US_CITY_POPULATIONS_0139,"US City Populations (2025)
 Missouri
-40,000
+45,000
 Capital",Jefferson City
 US_CITY_POPULATIONS_0140,"US City Populations (2025)
 Jefferson City","Missouri
-40,000
-Capital"
+45,000
+Capital + 16th Most Populous"
 US_CITY_POPULATIONS_0141,"US City Populations (2025)
 Montana
 30,000
@@ -565,7 +565,7 @@ Capital",Helena
 US_CITY_POPULATIONS_0142,"US City Populations (2025)
 Helena","Montana
 30,000
-Capital"
+Capital + 6th Most Populous"
 US_CITY_POPULATIONS_0143,"US City Populations (2025)
 Nebraska
 300,000
@@ -573,7 +573,7 @@ Capital",Lincoln
 US_CITY_POPULATIONS_0144,"US City Populations (2025)
 Lincoln","Nebraska
 300,000
-Capital"
+2nd Most Populous + Capital"
 US_CITY_POPULATIONS_0145,"US City Populations (2025)
 Nevada
 60,000
@@ -581,15 +581,15 @@ Capital",Carson City
 US_CITY_POPULATIONS_0146,"US City Populations (2025)
 Carson City","Nevada
 60,000
-Capital"
+Capital + 6th Most Populous"
 US_CITY_POPULATIONS_0147,"US City Populations (2025)
 New Hampshire
-40,000
+45,000
 Capital",Concord
 US_CITY_POPULATIONS_0148,"US City Populations (2025)
 Concord","New Hampshire
-40,000
-Capital"
+45,000
+3rd Most Populous + Capital"
 US_CITY_POPULATIONS_0149,"US City Populations (2025)
 New Jersey
 90,000
@@ -597,7 +597,7 @@ Capital",Trenton
 US_CITY_POPULATIONS_0150,"US City Populations (2025)
 Trenton","New Jersey
 90,000
-Capital"
+Capital + 10th Most Populous"
 US_CITY_POPULATIONS_0151,"US City Populations (2025)
 New York
 100,000
@@ -605,7 +605,7 @@ Capital",Albany
 US_CITY_POPULATIONS_0152,"US City Populations (2025)
 Albany","New York
 100,000
-Capital"
+Capital + 6th Most Populous"
 US_CITY_POPULATIONS_0153,"US City Populations (2025)
 North Carolina
 510,000
@@ -613,15 +613,15 @@ Capital",Raleigh
 US_CITY_POPULATIONS_0154,"US City Populations (2025)
 Raleigh","North Carolina
 510,000
-Capital"
+2nd Most Populous + Capital"
 US_CITY_POPULATIONS_0155,"US City Populations (2025)
 North Dakota
-70,000
+80,000
 Capital",Bismarck
 US_CITY_POPULATIONS_0156,"US City Populations (2025)
 Bismarck","North Dakota
-70,000
-Capital"
+80,000
+2nd Most Populous + Capital"
 US_CITY_POPULATIONS_0157,"US City Populations (2025)
 Oregon
 180,000
@@ -629,7 +629,7 @@ Capital",Salem
 US_CITY_POPULATIONS_0158,"US City Populations (2025)
 Salem","Oregon
 180,000
-Capital"
+3rd Most Populous + Capital"
 US_CITY_POPULATIONS_0159,"US City Populations (2025)
 Pennsylvania
 50,000
@@ -637,7 +637,7 @@ Capital",Harrisburg
 US_CITY_POPULATIONS_0160,"US City Populations (2025)
 Harrisburg","Pennsylvania
 50,000
-Capital"
+Capital + 9th Most Populous"
 US_CITY_POPULATIONS_0161,"US City Populations (2025)
 South Carolina
 140,000
@@ -645,7 +645,7 @@ Capital",Columbia
 US_CITY_POPULATIONS_0162,"US City Populations (2025)
 Columbia","South Carolina
 140,000
-Capital"
+2nd Most Populous + Capital"
 US_CITY_POPULATIONS_0163,"US City Populations (2025)
 South Dakota
 15,000
@@ -653,7 +653,7 @@ Capital",Pierre
 US_CITY_POPULATIONS_0164,"US City Populations (2025)
 Pierre","South Dakota
 15,000
-Capital"
+Capital + 11th Most Populous"
 US_CITY_POPULATIONS_0165,"US City Populations (2025)
 Texas
 1 million
@@ -661,7 +661,7 @@ Capital",Austin
 US_CITY_POPULATIONS_0166,"US City Populations (2025)
 Austin","Texas
 1 million
-Capital"
+5th Most Populous + Capital"
 US_CITY_POPULATIONS_0167,"US City Populations (2025)
 Vermont
 10,000
@@ -677,15 +677,15 @@ Capital",Richmond
 US_CITY_POPULATIONS_0170,"US City Populations (2025)
 Richmond","Virginia
 240,000
-Capital"
+4th Most Populous + Capital"
 US_CITY_POPULATIONS_0171,"US City Populations (2025)
 Washington
-60,000
+55,000
 Capital",Olympia
 US_CITY_POPULATIONS_0172,"US City Populations (2025)
 Olympia","Washington
-60,000
-Capital"
+55,000
+Capital + 24th Most Populous"
 US_CITY_POPULATIONS_0173,"US City Populations (2025)
 Wisconsin
 290,000
@@ -693,7 +693,7 @@ Capital",Madison
 US_CITY_POPULATIONS_0174,"US City Populations (2025)
 Madison","Wisconsin
 290,000
-Capital"
+2nd Most Populous + Capital"
 US_CITY_POPULATIONS_0175,"US City Populations (2025)
 American Samoa
 3,000
@@ -710,3 +710,287 @@ US_CITY_POPULATIONS_0178,"US City Populations (2025)
 Hagatna","Guam
 1,000
 Capital"
+US_CITY_POPULATIONS_0179,"US City Populations (2025)
+California
+1.4 million
+2nd Most Populous",San Diego
+US_CITY_POPULATIONS_0180,"US City Populations (2025)
+San Diego","California
+1.4 million
+2nd Most Populous"
+US_CITY_POPULATIONS_0181,"US City Populations (2025)
+California
+990,000
+3rd Most Populous",San Jose
+US_CITY_POPULATIONS_0182,"US City Populations (2025)
+San Jose","California
+990,000
+3rd Most Populous"
+US_CITY_POPULATIONS_0183,"US City Populations (2025)
+California
+830,000
+4th Most Populous",San Francisco
+US_CITY_POPULATIONS_0184,"US City Populations (2025)
+San Francisco","California
+830,000
+4th Most Populous"
+US_CITY_POPULATIONS_0185,"US City Populations (2025)
+Texas
+1.5 million
+2nd Most Populous",San Antonio
+US_CITY_POPULATIONS_0186,"US City Populations (2025)
+San Antonio","Texas
+1.5 million
+2nd Most Populous"
+US_CITY_POPULATIONS_0187,"US City Populations (2025)
+Texas
+1.3 million
+3rd Most Populous",Dallas
+US_CITY_POPULATIONS_0188,"US City Populations (2025)
+Dallas","Texas
+1.3 million
+3rd Most Populous"
+US_CITY_POPULATIONS_0189,"US City Populations (2025)
+Texas
+1 million
+4th Most Populous",Fort Worth
+US_CITY_POPULATIONS_0190,"US City Populations (2025)
+Fort Worth","Texas
+1 million
+4th Most Populous"
+US_CITY_POPULATIONS_0191,"US City Populations (2025)
+Florida
+490,000
+2nd Most Populous",Miami
+US_CITY_POPULATIONS_0192,"US City Populations (2025)
+Miami","Florida
+490,000
+2nd Most Populous"
+US_CITY_POPULATIONS_0193,"US City Populations (2025)
+Florida
+410,000
+3rd Most Populous",Tampa
+US_CITY_POPULATIONS_0194,"US City Populations (2025)
+Tampa","Florida
+410,000
+3rd Most Populous"
+US_CITY_POPULATIONS_0195,"US City Populations (2025)
+Florida
+330,000
+4th Most Populous",Orlando
+US_CITY_POPULATIONS_0196,"US City Populations (2025)
+Orlando","Florida
+330,000
+4th Most Populous"
+US_CITY_POPULATIONS_0197,"US City Populations (2025)
+Tennessee
+610,000
+2nd Most Populous",Memphis
+US_CITY_POPULATIONS_0198,"US City Populations (2025)
+Memphis","Tennessee
+610,000
+2nd Most Populous"
+US_CITY_POPULATIONS_0199,"US City Populations (2025)
+Ohio
+360,000
+2nd Most Populous",Cleveland
+US_CITY_POPULATIONS_0200,"US City Populations (2025)
+Cleveland","Ohio
+360,000
+2nd Most Populous"
+US_CITY_POPULATIONS_0201,"US City Populations (2025)
+Ohio
+310,000
+3rd Most Populous",Cincinnati
+US_CITY_POPULATIONS_0202,"US City Populations (2025)
+Cincinnati","Ohio
+310,000
+3rd Most Populous"
+US_CITY_POPULATIONS_0203,"US City Populations (2025)
+Pennsylvania
+310,000
+2nd Most Populous",Pittsburgh
+US_CITY_POPULATIONS_0204,"US City Populations (2025)
+Pittsburgh","Pennsylvania
+310,000
+2nd Most Populous"
+US_CITY_POPULATIONS_0205,"US City Populations (2025)
+Missouri
+280,000
+2nd Most Populous",St. Louis
+US_CITY_POPULATIONS_0206,"US City Populations (2025)
+St. Louis","Missouri
+280,000
+2nd Most Populous"
+US_CITY_POPULATIONS_0207,"US City Populations (2025)
+New York
+270,000
+2nd Most Populous",Buffalo
+US_CITY_POPULATIONS_0208,"US City Populations (2025)
+Buffalo","New York
+270,000
+2nd Most Populous"
+US_CITY_POPULATIONS_0209,"US City Populations (2025)
+Arizona
+550,000
+2nd Most Populous",Tucson
+US_CITY_POPULATIONS_0210,"US City Populations (2025)
+Tucson","Arizona
+550,000
+2nd Most Populous"
+US_CITY_POPULATIONS_0211,"US City Populations (2025)
+Texas
+680,000
+6th Most Populous",El Paso
+US_CITY_POPULATIONS_0212,"US City Populations (2025)
+El Paso","Texas
+680,000
+6th Most Populous"
+US_CITY_POPULATIONS_0213,"US City Populations (2025)
+Texas
+1 million
+5th Most Populous",Austin
+US_CITY_POPULATIONS_0214,"US City Populations (2025)
+North Carolina
+510,000
+2nd Most Populous",Raleigh
+US_CITY_POPULATIONS_0215,"US City Populations (2025)
+Minnesota
+310,000
+2nd Most Populous",Saint Paul
+US_CITY_POPULATIONS_0216,"US City Populations (2025)
+Nebraska
+300,000
+2nd Most Populous",Lincoln
+US_CITY_POPULATIONS_0217,"US City Populations (2025)
+Louisiana
+220,000
+2nd Most Populous",Baton Rouge
+US_CITY_POPULATIONS_0218,"US City Populations (2025)
+Wisconsin
+290,000
+2nd Most Populous",Madison
+US_CITY_POPULATIONS_0219,"US City Populations (2025)
+North Dakota
+80,000
+2nd Most Populous",Bismarck
+US_CITY_POPULATIONS_0220,"US City Populations (2025)
+South Carolina
+140,000
+2nd Most Populous",Columbia
+US_CITY_POPULATIONS_0221,"US City Populations (2025)
+California
+540,000
+6th Most Populous",Sacramento
+US_CITY_POPULATIONS_0222,"US City Populations (2025)
+Oregon
+180,000
+3rd Most Populous",Salem
+US_CITY_POPULATIONS_0223,"US City Populations (2025)
+Oklahoma
+720,000
+Capital",Oklahoma City
+US_CITY_POPULATIONS_0224,"US City Populations (2025)
+Arizona
+1.7 million
+Capital",Phoenix
+US_CITY_POPULATIONS_0225,"US City Populations (2025)
+Colorado
+740,000
+Capital",Denver
+US_CITY_POPULATIONS_0226,"US City Populations (2025)
+Indiana
+900,000
+Capital",Indianapolis
+US_CITY_POPULATIONS_0227,"US City Populations (2025)
+Massachusetts
+670,000
+Capital",Boston
+US_CITY_POPULATIONS_0228,"US City Populations (2025)
+Puerto Rico
+330,000
+Capital",San Juan
+US_CITY_POPULATIONS_0229,"US City Populations (2025)
+District of Columbia
+690,000
+Capital","Washington, D.C."
+US_CITY_POPULATIONS_0230,"US City Populations (2025)
+Ohio
+940,000
+Capital",Columbus
+US_CITY_POPULATIONS_0231,"US City Populations (2025)
+Hawaii
+340,000
+Capital",Honolulu
+US_CITY_POPULATIONS_0232,"US City Populations (2025)
+Idaho
+240,000
+Capital",Boise
+US_CITY_POPULATIONS_0233,"US City Populations (2025)
+Rhode Island
+200,000
+Capital",Providence
+US_CITY_POPULATIONS_0234,"US City Populations (2025)
+Wyoming
+65,000
+Capital",Cheyenne
+US_CITY_POPULATIONS_0235,"US City Populations (2025)
+Arkansas
+210,000
+Capital",Little Rock
+US_CITY_POPULATIONS_0236,"US City Populations (2025)
+Georgia
+530,000
+Capital",Atlanta
+US_CITY_POPULATIONS_0237,"US City Populations (2025)
+Northern Mariana Islands
+48,000
+Capital",Saipan
+US_CITY_POPULATIONS_0238,"US City Populations (2025)
+Tennessee
+720,000
+Capital",Nashville
+US_CITY_POPULATIONS_0239,"US City Populations (2025)
+Virgin Islands (U.S.)
+18,000
+Capital",Charlotte Amalie
+US_CITY_POPULATIONS_0240,"US City Populations (2025)
+West Virginia
+45,000
+Capital",Charleston (Smaller)
+US_CITY_POPULATIONS_0241,"US City Populations (2025)
+Iowa
+210,000
+Capital",Des Moines
+US_CITY_POPULATIONS_0242,"US City Populations (2025)
+Mississippi
+140,000
+Capital",Jackson
+US_CITY_POPULATIONS_0243,"US City Populations (2025)
+Utah
+220,000
+Capital",Salt Lake City
+US_CITY_POPULATIONS_0244,"US City Populations (2025)
+Alaska
+30,000
+3rd Most Populous",Juneau
+US_CITY_POPULATIONS_0245,"US City Populations (2025)
+Delaware
+40,000
+2nd Most Populous",Dover
+US_CITY_POPULATIONS_0246,"US City Populations (2025)
+Connecticut
+120,000
+4th Most Populous",Hartford
+US_CITY_POPULATIONS_0247,"US City Populations (2025)
+Kansas
+130,000
+5th Most Populous",Topeka
+US_CITY_POPULATIONS_0248,"US City Populations (2025)
+New Hampshire
+45,000
+3rd Most Populous",Concord
+US_CITY_POPULATIONS_0249,"US City Populations (2025)
+Virginia
+240,000
+4th Most Populous",Richmond
