@@ -2,6 +2,9 @@
 
 Links to reference pages used to build or update decks.
 
+## US State Flags
+- [Flag of [State] — Wikipedia](https://en.wikipedia.org/wiki/Flag_of_Alabama) — flag images sourced via Wikipedia/Wikimedia Commons pageimages API (Dec 2026)
+
 ## US City Populations
 - [List of United States cities by population](https://en.wikipedia.org/wiki/List_of_United_States_cities_by_population) — 2025 population estimates (updated Dec 2026)
 

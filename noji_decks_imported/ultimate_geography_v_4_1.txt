@@ -1,0 +1,2924 @@
+? Location
+England Constituent country of the United Kingdom.
+In 3 months
+? Flag
+England Constituent country of the United Kingdom.
+In 10 months
+? Capital London Hint: Not a sovereign country
+England Constituent country of the United Kingdom.
+In 5 months
+England Constituent country of the United Kingdom. Capital ?
+Capital London
+In 6 months
+? Location
+Scotland Constituent country of the United Kingdom.
+In 6 months
+? Flag
+Scotland Constituent country of the United Kingdom.
+In 2 months
+? Capital Edinburgh
+Scotland Constituent country of the United Kingdom.
+In 6 months
+Scotland Constituent country of the United Kingdom. Capital ?
+Capital Edinburgh
+In 14 days
+? Location
+United Kingdom
+In 4 months
+? Flag
+United Kingdom
+In 6 months
+? Capital London Hint: Sovereign country
+United Kingdom
+In 5 months
+United Kingdom Capital ?
+Capital London
+In 24 days
+? Location
+Northern Ireland Constituent country of the United Kingdom.
+In 11 months
+? Capital Belfast
+Northern Ireland Constituent country of the United Kingdom.
+In 11 months
+Northern Ireland Constituent country of the United Kingdom. Capital ?
+Capital Belfast
+In 5 months
+? Location
+France
+In 4 months
+? Flag
+France
+In 1 year
+? Capital Paris
+France
+In 3 months
+France Capital ?
+Capital Paris
+In 1 year
+? Location
+Wales Constituent country of the United Kingdom.
+In 5 months
+? Flag
+Wales Constituent country of the United Kingdom.
+In 6 months
+? Capital Cardiff
+Wales Constituent country of the United Kingdom.
+In 6 months
+Wales Constituent country of the United Kingdom. Capital ?
+Capital Cardiff
+In a month
+? Location
+Georgia
+In 27 days
+? Flag
+Georgia
+In 3 months
+? Capital Tbilisi
+Georgia
+In 11 months
+Georgia Capital ?
+Tbilisi
+In 4 months
+? Location
+Germany
+In 10 days
+? Flag
+Germany
+In 5 months
+? Capital Berlin
+Germany
+In 4 months
+Germany Capital ?
+Capital Berlin
+In 5 months
+? Location
+Greece
+In 7 months
+? Flag
+Greece
+In 4 months
+? Capital Athens
+Greece
+In 4 months
+Greece Capital ?
+Capital Athens
+In 1 year
+? Location
+Greenland Constituent country in the Kingdom of Denmark.
+In 6 months
+? Flag
+Greenland Constituent country in the Kingdom of Denmark.
+In 10 months
+? Capital Nuuk
+Greenland Constituent country in the Kingdom of Denmark.
+In 6 months
+Greenland Constituent country in the Kingdom of Denmark. Capital ?
+Capital Nuuk
+In 5 months
+? Location
+Hungary
+In a month
+? Flag
+Hungary
+In 6 months
+? Capital Budapest
+Hungary
+In 11 months
+Hungary Capital ?
+Capital Budapest
+In 2 months
+? Location
+Albania
+In 6 months
+? Flag
+Albania
+In 6 months
+? Capital Tirana
+Albania
+In 5 months
+Albania Capital ?
+Capital Tirana
+In 3 months
+? Location
+Andorra
+In 28 days
+? Flag
+Andorra Flag similar to Moldova (wider, coat of arms with eagle).
+In 4 months
+? Capital Andorra la Vella
+Andorra
+In 4 months
+Andorra Capital ?
+Capital Andorra la Vella
+In 4 months
+? Location
+Austria
+In 2 months
+? Flag
+Austria Flag similar to Latvia (darker red, narrower white band).
+In 3 months
+? Capital Vienna
+Austria
+In 2 months
+Austria Capital ?
+Capital Vienna
+In 6 months
+? Location
+Azerbaijan
+In a month
+? Flag
+Azerbaijan
+In 7 months
+? Capital Baku
+Azerbaijan
+In 10 months
+Azerbaijan Capital ?
+Capital Baku
+In a month
+? Location
+Belarus
+In 3 months
+? Flag
+Belarus
+In 1 year
+? Capital Minsk
+Belarus
+In 6 months
+Belarus Capital ?
+Capital Minsk
+In 6 months
+? Location
+Belgium
+In 6 months
+? Flag
+Belgium
+In 10 months
+? Capital Brussels Hint: Sovereign country
+Belgium
+In 5 months
+Belgium Capital ?
+Capital Brussels
+In a month
+? Location
+Bosnia and Herzegovina
+In 6 months
+? Flag
+Bosnia and Herzegovina
+In 11 months
+? Capital Sarajevo
+Bosnia and Herzegovina
+In 5 months
+Bosnia and Herzegovina Capital ?
+Capital Sarajevo
+In 11 months
+? Location
+Bulgaria
+In 2 months
+? Flag
+Bulgaria
+In 10 months
+? Capital Sofia
+Bulgaria
+In 6 months
+Bulgaria Capital ?
+Capital Sofia
+In 11 months
+? Location
+Croatia
+In 6 months
+? Flag
+Croatia
+In 11 months
+? Capital Zagreb
+Croatia
+In 10 months
+Croatia Capital ?
+Capital Zagreb
+In 11 months
+? Location
+Czech Republic Also known as Czechia.
+In a month
+? Flag
+Czech Republic Also known as Czechia.
+In 3 months
+? Capital Prague
+Czech Republic Also known as Czechia.
+In 7 days
+Czech Republic Also known as Czechia. Capital ?
+Capital Prague
+In 4 months
+? Location
+Denmark
+In 18 days
+? Flag
+Denmark
+In 11 months
+? Capital Copenhagen
+Denmark
+In 3 days
+Denmark Capital ?
+Capital Copenhagen
+In 10 months
+? Location
+Estonia
+In a month
+? Flag
+Estonia
+In 11 months
+? Capital Tallinn
+Estonia
+In 10 months
+Estonia Capital ?
+Capital Tallinn
+In 12 days
+? Location
+Faroe Islands Constituent country in the Kingdom of Denmark.
+In 14 days
+? Flag
+Faroe Islands Constituent country in the Kingdom of Denmark. Flag similar to Iceland (blue background, red and white cross), Norway (red background, blue and white cross).
+In 4 months
+? Capital Tórshavn
+Faroe Islands Constituent country in the Kingdom of Denmark.
+In 3 months
+Faroe Islands Constituent country in the Kingdom of Denmark. Capital ?
+Capital Tórshavn
+In 6 months
+? Location
+Finland
+In 5 months
+? Flag
+Finland
+In 3 months
+? Capital Helsinki
+Finland
+In 10 months
+Finland Capital ?
+Capital Helsinki
+In 4 months
+? Location
+Iceland
+In 31 days
+? Flag
+Iceland Flag similar to Norway (red background, blue cross), Faroe Islands (white background, red and blue cross).
+In 5 months
+? Capital Reykjavík
+Iceland
+In 2 months
+Iceland Capital ?
+Capital Reykjavík
+In 2 months
+? Location
+Ireland
+In 4 months
+? Flag
+Ireland Flag similar to Ivory Coast (green and orange flipped, narrower).
+In 5 months
+? Capital Dublin
+Ireland
+In 5 months
+Ireland Capital ?
+Capital Dublin
+In 1 year
+? Location
+Italy
+In 29 days
+? Flag
+Italy
+In 5 months
+? Capital Rome
+Italy
+In 4 months
+Italy Capital ?
+Capital Rome
+In 6 months
+? Location
+Latvia
+In 2 months
+? Flag
+Latvia Flag similar to Austria (brighter red, wider white band).
+In 6 months
+? Capital Riga
+Latvia
+In 11 months
+Latvia Capital ?
+Capital Riga
+In a month
+? Location
+Liechtenstein
+In a month
+? Flag
+Liechtenstein
+In 6 months
+? Capital Vaduz
+Liechtenstein
+In 3 months
+Liechtenstein Capital ?
+Capital Vaduz
+In a month
+? Location
+Lithuania
+In 18 days
+? Flag
+Lithuania
+In 11 months
+? Capital Vilnius
+Lithuania
+In 5 months
+Lithuania Capital ?
+Capital Vilnius
+In 11 months
+? Location
+Luxembourg
+Tomorrow
+? Flag
+Luxembourg Flag similar to Netherlands (darker blue).
+In 4 months
+? Capital Luxembourg City
+Luxembourg Officially Luxembourg.
+In 1 year
+Luxembourg Capital ?
+Capital Luxembourg City Officially Luxembourg.
+In 7 months
+? Location
+North Macedonia Formerly known as Macedonia.
+In 10 days
+? Flag
+North Macedonia Formerly known as Macedonia.
+In 5 months
+? Capital Skopje
+North Macedonia Formerly known as Macedonia.
+In 4 months
+North Macedonia Formerly known as Macedonia. Capital ?
+Capital Skopje
+In 2 months
+? Location
+Malta
+In 2 months
+? Flag
+Malta
+In 11 months
+? Capital Valletta
+Malta
+In a month
+Malta Capital ?
+Capital Valletta
+In 10 months
+? Location
+Moldova
+In a month
+? Flag
+Moldova Flag similar to Andorra (narrower, coat of arms with motto).
+In a month
+? Capital Chișinău
+Moldova
+In 7 months
+Moldova Capital ?
+Capital Chișinău
+In 3 months
+? Location
+Monaco
+In 2 months
+? Flag
+Monaco Flag similar to Indonesia (wider, brighter red), Poland (red and white flipped, wider).
+In 1 year
+? Capital Monaco
+Monaco
+In 1 year
+Monaco Capital ?
+Capital Monaco
+In a month
+? Location
+Montenegro
+In 2 days
+? Flag
+Montenegro
+In a month
+? Capital Podgorica
+Montenegro Cetinje is an honorary capital.
+In 4 months
+Montenegro Capital ?
+Capital Podgorica Cetinje is an honorary capital.
+In 15 days
+? Location
+Netherlands
+In 6 months
+? Flag
+Netherlands Flag similar to Luxembourg (lighter blue).
+In 3 months
+? Capital Amsterdam
+Netherlands While Amsterdam is the official capital, The Hague is the seat of the executive and legislative branches.
+In 2 months
+Netherlands Capital ?
+Capital Amsterdam While Amsterdam is the official capital, The Hague is the seat of the executive and legislative branches.
+In 18 days
+? Location
+Norway
+In 4 months
+? Flag
+Norway Flag similar to Iceland (blue background, red cross), Faroe Islands (white background, red and blue cross).
+In 10 months
+? Capital Oslo
+Norway
+In 4 months
+Norway Capital ?
+Capital Oslo
+In 3 months
+? Location
+Poland
+In 5 months
+? Flag
+Poland Flag similar to Indonesia (white and red flipped, brighter red), Monaco (white and red flipped, narrower).
+In 5 months
+? Capital Warsaw
+Poland
+In 3 months
+Poland Capital ?
+Capital Warsaw
+In 5 months
+? Location
+Portugal
+In 6 months
+? Flag
+Portugal
+In 6 months
+? Capital Lisbon
+Portugal
+In 4 months
+Portugal Capital ?
+Capital Lisbon
+In 13 days
+? Location
+Romania
+In 3 months
+? Flag
+Romania Flag similar to Chad (slightly darker blue).
+In 11 months
+? Capital Bucharest
+Romania
+In 11 months
+Romania Capital ?
+Capital Bucharest
+In 5 months
+? Location
+Russia
+In 25 days
+? Flag
+Russia
+In 1 year
+? Capital Moscow
+Russia
+In 2 months
+Russia Capital ?
+Capital Moscow
+In 6 months
+? Location
+San Marino
+In 6 months
+? Flag
+San Marino
+In 6 months
+? Capital City of San Marino
+San Marino
+In 4 months
+San Marino Capital ?
+Capital City of San Marino
+In 2 months
+? Location
+Serbia
+In 6 months
+? Flag
+Serbia
+In 10 months
+? Capital Belgrade
+Serbia
+In 11 months
+Serbia Capital ?
+Capital Belgrade
+In 22 days
+? Location
+Slovakia
+In 2 months
+? Flag
+Slovakia
+In 6 months
+? Capital Bratislava
+Slovakia
+In 10 months
+Slovakia Capital ?
+Capital Bratislava
+In 3 months
+? Location
+Slovenia
+In 3 months
+? Flag
+Slovenia
+In 2 months
+? Capital Ljubljana
+Slovenia
+In 7 days
+Slovenia Capital ?
+Capital Ljubljana
+In 5 months
+? Location
+Spain
+In 5 months
+? Flag
+Spain
+In 1 year
+? Capital Madrid
+Spain
+In 6 months
+Spain Capital ?
+Capital Madrid
+In 4 months
+? Location
+Sweden
+In 4 months
+? Flag
+Sweden
+In 4 months
+? Capital Stockholm
+Sweden
+In 5 months
+Sweden Capital ?
+Capital Stockholm
+In 6 months
+? Location
+Switzerland
+In 7 months
+? Flag
+Switzerland
+In 9 months
+? Capital Bern
+Switzerland Switzerland has no official capital; Bern is the de facto capital.
+In 5 months
+Switzerland Capital ?
+Bern Switzerland has no official capital; Bern is the de facto capital.
+In 10 months
+? Location
+Turkey
+In 2 days
+? Flag
+Turkey
+In 5 months
+? Capital Ankara
+Turkey
+In 6 months
+Turkey Capital ?
+Capital Ankara
+In 10 months
+? Location
+Ukraine
+In 6 months
+? Flag
+Ukraine
+In 7 months
+? Capital Kyiv
+Ukraine Also known as Kiev
+In 5 months
+Ukraine Capital ?
+Kyiv Also known as Kiev
+In 20 days
+? Location
+Vatican City
+In a month
+? Flag
+Vatican City
+In 3 months
+? Capital Vatican City
+Vatican City
+In 4 months
+Vatican City Capital ?
+Capital Vatican City
+In 6 months
+? Location
+Armenia
+In 21 days
+? Flag
+Armenia
+In 6 months
+? Capital Yerevan
+Armenia
+In 4 months
+Armenia Capital ?
+Capital Yerevan
+In 10 months
+? Location
+Cyprus
+In 15 days
+? Flag
+Cyprus
+In 11 months
+? Capital Nicosia
+Cyprus
+In 9 days
+Cyprus Capital ?
+Capital Nicosia
+In 17 days
+? Location
+Kazakhstan
+In 6 months
+? Flag
+Kazakhstan
+In 11 months
+? Capital Nur-Sultan
+Kazakhstan Known as Astana until March 2019.
+In 5 months
+Kazakhstan Capital ?
+Capital Nur-Sultan Known as Astana until March 2019.
+In 2 months
+? Location
+Egypt
+In 6 months
+? Flag
+Egypt Flag similar to Iraq (text instead of emblem), Syria (two stars instead of emblem), Yemen (no emblem).
+In 4 months
+? Capital Cairo
+Egypt
+In 5 months
+Egypt Capital ?
+Capital Cairo
+In 3 months
+? Location
+Algeria
+In 5 months
+? Flag
+Algeria
+In 3 months
+? Capital Algiers
+Algeria
+In 4 months
+Algeria Capital ?
+Capital Algiers
+In 10 months
+? Location
+Angola
+In 6 months
+? Flag
+Angola
+In 6 months
+? Capital Luanda
+Angola
+In 6 months
+Angola Capital ?
+Capital Luanda
+In 4 months
+? Location
+Benin
+In 3 months
+? Flag
+Benin
+In 5 months
+? Capital Porto-Novo
+Benin While Porto-Novo is the official capital, Cotonou is the de facto seat of government.
+In 3 months
+Benin Capital ?
+Porto-Novo While Porto-Novo is the official capital, Cotonou is the de facto seat of government.
+In a month
+? Location
+Botswana
+In a month
+? Flag
+Botswana
+In 6 months
+? Capital Gaborone
+Botswana
+In a month
+Botswana Capital ?
+Capital Gaborone
+In 22 days
+? Location
+Burkina Faso
+In a month
+? Flag
+Burkina Faso
+In 5 months
+? Capital Ouagadougou
+Burkina Faso
+In 10 days
+Burkina Faso Capital ?
+Capital Ouagadougou
+In 5 months
+? Location
+Cameroon
+In 25 days
+? Flag
+Cameroon Flag similar to Senegal (green/yellow/red, green star).
+In 10 months
+? Capital Yaoundé
+Cameroon
+In a month
+Cameroon Capital ?
+Capital Yaoundé
+In a month
+? Location
+Burundi
+In 5 months
+? Flag
+Burundi
+In 11 months
+? Capital Gitega
+Burundi Official capital was moved from Bujumbura to Gitega in 2019.
+In 5 months
+Burundi Capital ?
+Capital Gitega Official capital was moved from Bujumbura to Gitega in 2019.
+In 2 months
+? Location
+Cape Verde Also known as Cabo Verde
+In 22 days
+? Flag
+Cape Verde Also known as Cabo Verde.
+In 6 months
+? Capital Praia
+Cape Verde Also known as Cabo Verde.
+In 1 year
+Cape Verde Also known as Cabo Verde. Capital ?
+Capital Praia
+In 2 months
+? Location
+São Tomé and Príncipe
+In 6 months
+? Flag
+São Tomé and Príncipe
+In 3 months
+? Capital São Tomé
+São Tomé and Príncipe
+In 4 months
+São Tomé and Príncipe Capital ?
+Capital São Tomé
+In 7 months
+? Location
+Central African Republic
+In 6 months
+? Flag
+Central African Republic
+In 2 months
+? Capital Bangui
+Central African Republic
+In 13 days
+Central African Republic Capital ?
+Capital Bangui
+In 5 months
+? Location
+Chad
+In 11 months
+? Flag
+Chad Flag similar to Romania (slightly lighter blue).
+In 6 months
+? Capital N'Djamena
+Chad
+In 6 months
+Chad Capital ?
+Capital N'Djamena
+In 2 months
+? Location
+Equatorial Guinea
+In 23 days
+? Flag
+Equatorial Guinea
+In 6 days
+? Capital Malabo
+Equatorial Guinea
+In a month
+Equatorial Guinea Capital ?
+Capital Malabo
+In 17 days
+? Location
+Kenya
+In 6 months
+? Flag
+Kenya
+In 4 months
+? Capital Nairobi
+Kenya
+In 11 months
+Kenya Capital ?
+Capital Nairobi
+In a month
+? Location
+Comoros
+In a month
+? Flag
+Comoros
+In 5 months
+? Capital Moroni
+Comoros
+In 7 months
+Comoros Capital ?
+Capital Moroni
+In 2 months
+? Location
+Ivory Coast Officially Côte d'Ivoire.
+In 4 months
+? Flag
+Ivory Coast Officially Côte d'Ivoire. Flag similar to Ireland (orange and green flipped, wider).
+In 11 months
+? Capital Yamoussoukro
+Ivory Coast Officially Côte d'Ivoire. While Yamoussoukro is the official capital, Abidjan is the de facto seat of government.
+In 10 months
+Ivory Coast Officially Côte d'Ivoire. Capital ?
+Yamoussoukro While Yamoussoukro is the official capital, Abidjan is the de facto seat of government.
+In 6 months
+? Location
+Democratic Republic of the Congo Formerly Zaire.
+In 2 months
+? Flag
+Democratic Republic of the Congo Formerly Zaire.
+In 10 months
+? Capital Kinshasa
+Democratic Republic of the Congo Formerly Zaire.
+In 6 months
+Democratic Republic of the Congo Formerly Zaire. Capital ?
+Capital Kinshasa
+In a month
+? Location
+Djibouti
+In a month
+? Flag
+Djibouti
+In 4 months
+? Capital Djibouti
+Djibouti
+In 3 months
+Djibouti Capital ?
+Capital Djibouti
+In a month
+? Location
+Guinea-Bissau
+In 4 days
+? Flag
+Guinea-Bissau
+In 11 months
+? Capital Bissau
+Guinea-Bissau
+In 2 months
+Guinea-Bissau Capital ?
+Capital Bissau
+In 14 days
+? Location
+Eritrea
+In 2 days
+? Flag
+Eritrea
+In 11 months
+? Capital Asmara
+Eritrea
+In 24 days
+Eritrea Capital ?
+Capital Asmara
+In 3 months
+? Location
+Ethiopia
+In 5 months
+? Flag
+Ethiopia
+In 1 year
+? Capital Addis Ababa
+Ethiopia
+In 7 months
+Ethiopia Capital ?
+Capital Addis Ababa
+In 11 months
+? Location
+Gabon
+In 17 days
+? Flag
+Gabon
+In 2 months
+? Capital Libreville
+Gabon
+In 6 months
+Gabon Capital ?
+Capital Libreville
+In 10 months
+? Location
+The Gambia
+In 5 months
+? Flag
+The Gambia
+In 5 months
+? Capital Banjul
+The Gambia
+In 7 months
+The Gambia Capital ?
+Capital Banjul
+In 11 months
+? Location
+Lesotho
+In a month
+? Flag
+Lesotho
+In 2 months
+? Capital Maseru
+Lesotho
+In 25 days
+Lesotho Capital ?
+Capital Maseru
+In 4 months
+? Location
+Liberia
+Tomorrow
+? Flag
+Liberia
+In 5 months
+? Capital Monrovia
+Liberia
+In 10 months
+Liberia Capital ?
+Capital Monrovia
+In 3 months
+? Location
+Madagascar
+In 5 months
+? Flag
+Madagascar
+In 5 months
+? Capital Antananarivo
+Madagascar
+In 11 months
+Madagascar Capital ?
+Capital Antananarivo
+In 24 days
+? Location
+Malawi
+In a month
+? Flag
+Malawi
+In 6 months
+? Capital Lilongwe
+Malawi
+In 6 months
+Malawi Capital ?
+Capital Lilongwe
+In 30 days
+? Location
+Mali
+In 3 months
+? Flag
+Mali Flag similar to Guinea (green and red flipped, slightly darker green).
+In 19 days
+? Capital Bamako
+Mali
+In 4 months
+Mali Capital ?
+Capital Bamako
+In 3 months
+? Location
+Mauritania
+In 7 months
+? Flag
+Mauritania
+In 7 months
+? Capital Nouakchott
+Mauritania
+In 11 months
+Mauritania Capital ?
+Capital Nouakchott
+In a month
+? Location
+Mauritius
+In 28 days
+? Flag
+Mauritius
+In a month
+? Capital Port Louis
+Mauritius
+In a month
+Mauritius Capital ?
+Capital Port Louis
+In 6 months
+? Location
+Morocco
+In 6 months
+? Flag
+Morocco
+In 11 months
+? Capital Rabat
+Morocco
+In 2 months
+Morocco Capital ?
+Capital Rabat
+In 4 months
+? Location
+Mozambique
+In 6 months
+? Flag
+Mozambique
+In a month
+? Capital Maputo
+Mozambique
+In 11 months
+Mozambique Capital ?
+Capital Maputo
+In 6 months
+? Location
+Namibia
+In 6 months
+? Flag
+Namibia
+In 6 months
+? Capital Windhoek
+Namibia
+In 4 months
+Namibia Capital ?
+Capital Windhoek
+In 6 months
+? Location
+Niger
+In 3 months
+? Flag
+Niger
+In 7 months
+? Capital Niamey
+Niger
+In 5 months
+Niger Capital ?
+Capital Niamey
+In a month
+? Location
+Nigeria
+In 5 months
+? Flag
+Nigeria
+In 7 months
+? Capital Abuja
+Nigeria
+In 10 months
+Nigeria Capital ?
+Capital Abuja
+In 6 months
+? Location
+Republic of the Congo
+In 19 days
+? Flag
+Republic of the Congo
+In 6 months
+? Capital Brazzaville
+Republic of the Congo
+In 11 months
+Republic of the Congo Capital ?
+Capital Brazzaville
+In 5 months
+? Location
+Rwanda
+In 5 months
+? Flag
+Rwanda
+In 6 months
+? Capital Kigali
+Rwanda
+In 6 months
+Rwanda Capital ?
+Capital Kigali
+In 6 months
+? Location
+Senegal
+In 5 days
+? Flag
+Senegal Flag similar to Cameroon (green/red/yellow, yellow star).
+In 7 months
+? Capital Dakar
+Senegal
+In 10 months
+Senegal Capital ?
+Capital Dakar
+In 6 days
+? Location
+Seychelles
+In 2 months
+? Flag
+Seychelles
+In 5 months
+? Capital Victoria
+Seychelles
+In 10 months
+Seychelles Capital ?
+Capital Victoria
+In 6 days
+? Location
+Sierra Leone
+In 15 days
+? Flag
+Sierra Leone
+In 2 months
+? Capital Freetown
+Sierra Leone
+In 9 days
+Sierra Leone Capital ?
+Capital Freetown
+In 5 months
+? Location
+South Africa
+In 6 months
+? Flag
+South Africa
+In 6 months
+? Capital Pretoria, Cape Town, Bloemfontein
+South Africa South Africa has no legally defined capital: the branches of government are split over three cities: Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial).
+In 6 months
+South Africa Capital ?
+Capital Pretoria, Cape Town, Bloemfontein South Africa has no legally defined capital: the branches of government are split over three cities: Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial).
+In 5 months
+? Location
+Sudan
+In 6 months
+? Flag
+Sudan Flag similar to Palestine (red arrow, green stripe).
+In 11 months
+? Capital Khartoum
+Sudan
+In 7 months
+Sudan Capital ?
+Capital Khartoum
+In 4 months
+? Location
+Eswatini Known as Swaziland until 2018.
+In 6 months
+? Flag
+Eswatini Known as Swaziland until 2018.
+In 6 months
+? Capital Mbabane
+Eswatini Known as Swaziland until 2018. While Mbabane is the official, executive capital, Lobamba is the traditional, spiritual and legislative capital.
+In 5 months
+Eswatini Known as Swaziland until 2018. Capital ?
+Capital Mbabane While Mbabane is the official, executive capital, Lobamba is the traditional, spiritual and legislative capital.
+In 11 months
+? Location
+Tanzania
+In 2 months
+? Flag
+Tanzania
+In 2 months
+? Capital Dodoma
+Tanzania While Dodoma is the official capital, Dar es Salaam is the de facto seat of government.
+In 10 months
+Tanzania Capital ?
+Dodoma While Dodoma is the official capital, Dar es Salaam is the de facto seat of government.
+In 6 months
+? Location
+Togo
+In 5 months
+? Flag
+Togo
+In 6 months
+? Capital Lomé
+Togo
+In a month
+Togo Capital ?
+Capital Lomé
+In 7 months
+? Location
+Tunisia
+In 3 months
+? Flag
+Tunisia
+In 4 months
+? Capital Tunis
+Tunisia
+In 4 months
+Tunisia Capital ?
+Capital Tunis
+In 6 months
+? Location
+Uganda
+In 5 days
+? Flag
+Uganda
+In 6 months
+? Capital Kampala
+Uganda
+In 6 months
+Uganda Capital ?
+Capital Kampala
+In 2 months
+? Location
+Sahrawi Arab Democratic Republic Partially recognised state claimed by Morocco.
+In 30 days
+? Flag
+Sahrawi Arab Democratic Republic Partially recognised state claimed by Morocco.
+In 4 months
+? Capital Laayoune
+Sahrawi Arab Democratic Republic Partially recognised state claimed by Morocco. While Laayoune, also known as El Aaiún, is the declared capital, Tifariti is the de facto seat of government.
+In 3 months
+Sahrawi Arab Democratic Republic Partially recognised state claimed by Morocco. Capital ?
+Capital Laayoune While Laayoune, also known as El Aaiún, is the declared capital, Tifariti is the de facto seat of government.
+In a month
+? Location
+Zambia
+In a month
+? Flag
+Zambia
+In 11 months
+? Capital Lusaka
+Zambia
+In 29 days
+Zambia Capital ?
+Capital Lusaka
+In 4 months
+? Location
+Zimbabwe
+In a month
+? Flag
+Zimbabwe
+In 11 months
+? Capital Harare
+Zimbabwe
+In 4 months
+Zimbabwe Capital ?
+Capital Harare
+In 11 days
+? Location
+Canary Islands Autonomous community of Spain.
+In 2 months
+? Location
+Afghanistan
+In 3 days
+? Flag
+Afghanistan
+In 9 months
+? Capital Kabul
+Afghanistan
+In 11 months
+Afghanistan Capital ?
+Capital Kabul
+In 5 months
+? Location
+Bahrain
+In a month
+? Flag
+Bahrain Flag similar to Qatar (wider, more serrated edges, maroon).
+In 3 months
+? Capital Manama
+Bahrain
+In 11 months
+Bahrain Capital ?
+Capital Manama
+In 7 months
+? Location
+Bangladesh
+In 3 months
+? Flag
+Bangladesh
+In 6 months
+? Capital Dhaka
+Bangladesh
+In 1 year
+Bangladesh Capital ?
+Capital Dhaka
+In 6 months
+? Location
+Bhutan
+In 7 months
+? Flag
+Bhutan
+In 6 months
+? Capital Thimphu
+Bhutan
+In 6 months
+Bhutan Capital ?
+Capital Thimphu
+In 10 months
+? Location
+Brunei
+In 2 months
+? Flag
+Brunei
+In 6 months
+? Capital Bandar Seri Begawan
+Brunei
+In a month
+Brunei Capital ?
+Capital Bandar Seri Begawan
+In 1 year
+? Location
+China
+In 5 months
+? Flag
+China
+In 5 months
+? Capital Beijing
+China
+In 5 months
+China Capital ?
+Capital Beijing
+In 6 months
+? Location
+Cambodia
+In 6 months
+? Flag
+Cambodia
+In 11 months
+? Capital Phnom Penh
+Cambodia
+In 5 months
+Cambodia Capital ?
+Capital Phnom Penh
+In 2 months
+? Location
+Indonesia
+In 6 months
+? Flag
+Indonesia Flag similar to Monaco (narrower, darker red), Poland (red and white flipped, darker red).
+In 6 months
+? Capital Jakarta
+Indonesia
+In 6 months
+Indonesia Capital ?
+Capital Jakarta
+In 5 months
+? Location
+India
+In 5 months
+? Flag
+India
+In 26 days
+? Capital New Delhi
+India
+In 20 days
+India Capital ?
+Capital New Delhi
+In 15 days
+? Location
+Hong Kong Special Administrative Region of China.
+In 7 months
+? Flag
+Hong Kong Special Administrative Region of China.
+In 6 months
+? Location
+Iran
+In a month
+? Flag
+Iran
+In 1 year
+? Capital Tehran
+Iran
+In 7 months
+Iran Capital ?
+Capital Tehran
+In a month
+? Location
+Israel
+In 4 months
+? Flag
+Israel
+In a month
+? Capital Jerusalem
+Israel
+In 7 months
+Israel Capital ?
+Capital Jerusalem
+In a month
+? Location
+Iraq
+In a month
+? Flag
+Iraq Flag similar to Egypt (emblem instead of text), Syria (two stars instead of text), Yemen (no text).
+In 11 months
+? Capital Baghdad
+Iraq
+In 1 year
+Iraq Capital ?
+Capital Baghdad
+In a month
+? Location
+South Korea
+In 29 days
+? Flag
+South Korea
+In 4 months
+? Capital Seoul
+South Korea
+In 1 year
+South Korea Capital ?
+Capital Seoul
+In 4 months
+? Location
+North Korea
+In 6 months
+? Flag
+North Korea
+In 25 days
+? Capital Pyongyang
+North Korea
+In 10 months
+North Korea Capital ?
+Capital Pyongyang
+In 3 days
+? Location
+Jordan
+In 3 days
+? Flag
+Jordan
+In 7 months
+? Capital Amman
+Jordan
+In 2 months
+Jordan Capital ?
+Capital Amman
+In 4 months
+? Location
+Japan
+In 5 months
+? Flag
+Japan
+In 4 months
+? Capital Tokyo
+Japan
+In 1 year
+Japan Capital ?
+Capital Tokyo
+In 22 days
+? Location
+Lebanon
+In 6 months
+? Flag
+Lebanon
+In 7 months
+? Capital Beirut
+Lebanon
+In 5 months
+Lebanon Capital ?
+Capital Beirut
+In 11 months
+? Location
+Laos
+In 6 months
+? Flag
+Laos
+In 7 months
+? Capital Vientiane
+Laos
+In 6 months
+Laos Capital ?
+Capital Vientiane
+In 27 days
+? Location
+Kyrgyzstan
+In 5 days
+? Flag
+Kyrgyzstan
+In 6 months
+? Capital Bishkek
+Kyrgyzstan
+In 6 months
+Kyrgyzstan Capital ?
+Capital Bishkek
+In a month
+? Location
+Kuwait
+In 10 days
+? Flag
+Kuwait
+In 4 months
+? Capital Kuwait City
+Kuwait
+In 4 months
+Kuwait Capital ?
+Capital Kuwait City
+In a month
+? Location
+Myanmar Also known as Burma.
+In 2 months
+? Flag
+Myanmar Also known as Burma.
+In 11 months
+? Capital Naypyidaw
+Myanmar Also known as Burma.
+In 28 days
+Myanmar Also known as Burma. Capital ?
+Capital Naypyidaw
+In 4 months
+? Location
+Mongolia
+In 5 days
+? Flag
+Mongolia
+In 4 days
+? Capital Ulaanbaatar
+Mongolia
+In 11 months
+Mongolia Capital ?
+Capital Ulaanbaatar
+In 13 days
+? Location
+Maldives
+In 2 months
+? Flag
+Maldives
+In 10 months
+? Capital Malé
+Maldives
+In 10 months
+Maldives Capital ?
+Capital Malé
+In 11 months
+? Location
+Malaysia
+In 7 months
+? Flag
+Malaysia
+In 5 months
+? Capital Kuala Lumpur
+Malaysia
+In 12 days
+Malaysia Capital ?
+Capital Kuala Lumpur
+In 7 months
+? Location
+Oman
+In 11 months
+? Flag
+Oman
+In 6 months
+? Capital Muscat
+Oman
+In 6 months
+Oman Capital ?
+Capital Muscat
+In 6 months
+? Location
+Nepal
+In 5 months
+? Flag
+Nepal
+In 5 months
+? Capital Kathmandu
+Nepal
+In 10 months
+Nepal Capital ?
+Capital Kathmandu
+In 6 months
+? Location
+Palestine
+In 3 months
+? Flag
+Palestine Flag similar to Sudan (green arrow, red stripe).
+In 10 months
+? Capital Ramallah
+Palestine
+In 18 days
+Palestine Capital ?
+Capital Ramallah
+In 5 months
+? Location
+Pakistan
+In 21 days
+? Flag
+Pakistan
+In 11 months
+? Capital Islamabad
+Pakistan
+In 6 months
+Pakistan Capital ?
+Capital Islamabad
+In 19 days
+? Location
+Qatar
+In 14 days
+? Flag
+Qatar Flag similar to Bahrain (narrower, fewer serrated edges, red).
+In 10 months
+? Capital Doha
+Qatar
+In 7 months
+Qatar Capital ?
+Capital Doha
+In 3 months
+? Location
+Saudi Arabia
+In 11 months
+? Flag
+Saudi Arabia
+In 10 months
+? Capital Riyadh
+Saudi Arabia
+In 11 months
+Saudi Arabia Capital ?
+Capital Riyadh
+In 5 days
+? Location
+Singapore
+In 13 days
+? Flag
+Singapore
+In 3 months
+? Capital Singapore
+Singapore
+In 1 year
+Singapore Capital ?
+Capital Singapore
+In a month
+? Location
+Syria
+In 4 months
+? Flag
+Syria Flag similar to Egypt (emblem instead of stars), Iraq (text instead of stars), Yemen (no stars).
+In 11 months
+? Capital Damascus
+Syria
+In 6 months
+Syria Capital ?
+Capital Damascus
+In 5 months
+? Location
+Taiwan Partially recognised state claimed by China.
+In 7 months
+? Flag
+Taiwan Partially recognised state claimed by China.
+In 5 months
+? Capital Taipei
+Taiwan Partially recognised state claimed by China.
+In a month
+Taiwan Partially recognised state claimed by China. Capital ?
+Capital Taipei
+In 18 days
+? Location
+Sri Lanka
+In 6 months
+? Flag
+Sri Lanka
+In 6 months
+? Capital Sri Jayawardenepura Kotte
+Sri Lanka Colombo is often referred to as the capital but Sri Jayawardenepura Kotte, a suburb of Colombo, is the official, legislative capital.
+In 6 months
+Sri Lanka Capital ?
+Sri Jayawardenepura Kotte Colombo is often referred to as the capital but Sri Jayawardenepura Kotte, a suburb of Colombo, is the official, legislative capital.
+In 21 days
+? Location
+Tajikistan
+In 4 months
+? Flag
+Tajikistan
+In 5 months
+? Capital Dushanbe
+Tajikistan
+In 6 months
+Tajikistan Capital ?
+Capital Dushanbe
+In 6 months
+? Location
+Thailand
+In 4 days
+? Flag
+Thailand
+In 11 months
+? Capital Bangkok
+Thailand
+In 10 months
+Thailand Capital ?
+Capital Bangkok
+In 3 months
+? Location
+East Timor Also known as Timor-Leste.
+In 14 days
+? Flag
+East Timor Also known as Timor-Leste.
+In 6 months
+? Capital Dili
+East Timor Also known as Timor-Leste.
+In 6 months
+East Timor Also known as Timor-Leste. Capital ?
+Capital Dili
+In 30 days
+? Location
+United Arab Emirates
+In 23 days
+? Flag
+United Arab Emirates
+In 5 months
+? Capital Abu Dhabi
+United Arab Emirates
+In 6 months
+United Arab Emirates Capital ?
+Capital Abu Dhabi
+In 7 days
+? Location
+Turkmenistan
+In 2 months
+? Flag
+Turkmenistan
+In 6 months
+? Capital Ashgabat
+Turkmenistan
+In 6 months
+Turkmenistan Capital ?
+Capital Ashgabat
+In 11 months
+? Location
+Yemen
+In 2 days
+? Flag
+Yemen Flag similar to Egypt (with emblem), Iraq (with text), Syria (with two stars).
+In 7 months
+? Capital Sana'a
+Yemen
+In 10 months
+Yemen Capital ?
+Capital Sana'a
+In 10 months
+? Location
+Vietnam
+In a month
+? Flag
+Vietnam
+In 11 months
+? Capital Hanoi
+Vietnam
+In 10 months
+Vietnam Capital ?
+Capital Hanoi
+In 2 months
+? Location
+Uzbekistan
+In 3 months
+? Flag
+Uzbekistan
+In 11 months
+? Capital Tashkent
+Uzbekistan
+In 3 months
+Uzbekistan Capital ?
+Capital Tashkent
+In 3 months
+? Location
+Fiji
+In 3 months
+? Flag
+Fiji
+In 6 months
+? Capital Suva
+Fiji
+In 6 months
+Fiji Capital ?
+Capital Suva
+In a month
+? Location
+Papua New Guinea
+In 6 months
+? Flag
+Papua New Guinea
+In 5 months
+? Capital Port Moresby
+Papua New Guinea
+In a month
+Papua New Guinea Capital ?
+Capital Port Moresby
+In 4 months
+? Location
+Australia
+In 3 days
+? Flag
+Australia Flag similar to New Zealand (red stars, two fewer stars).
+In 10 months
+? Capital Canberra
+Australia
+In 8 months
+Australia Capital ?
+Capital Canberra
+In 15 days
+? Location
+Solomon Islands
+In 4 months
+? Flag
+Solomon Islands
+In 6 months
+? Capital Honiara
+Solomon Islands
+In 6 months
+Solomon Islands Capital ?
+Capital Honiara
+In 4 months
+? Location
+Argentina
+In 2 months
+? Flag
+Argentina
+In 4 months
+? Capital Buenos Aires
+Argentina
+In 7 months
+Argentina Capital ?
+Capital Buenos Aires
+In 7 months
+? Location
+Bolivia
+In 16 days
+? Flag
+Bolivia Flag similar to Ghana (star instead of coat of arms).
+In 6 months
+? Capital Sucre
+Bolivia While Sucre is the constitutional capital, La Paz is the seat of government.
+In 6 months
+Bolivia Capital ?
+Capital Sucre While Sucre is the constitutional capital, La Paz is the seat of government.
+In 4 months
+? Location
+Brazil
+In 5 months
+? Flag
+Brazil
+In 4 months
+? Capital Brasília
+Brazil
+In 4 months
+Brazil Capital ?
+Capital Brasília
+In 5 months
+? Location
+Chile
+In a month
+? Flag
+Chile
+In 10 months
+? Capital Santiago
+Chile
+In 6 months
+Chile Capital ?
+Capital Santiago
+In 7 months
+? Location
+Colombia
+In 3 months
+? Flag
+Colombia Flag similar to Ecuador (with coat of arms).
+In 10 months
+? Capital Bogotá
+Colombia
+In 6 months
+Colombia Capital ?
+Capital Bogotá
+In 6 months
+? Location
+Ecuador
+In 9 days
+? Flag
+Ecuador Flag similar to Colombia (no coat of arms).
+In 6 months
+? Capital Quito
+Ecuador
+In a month
+Ecuador Capital ?
+Capital Quito
+In 7 months
+? Location
+Guyana
+In a month
+? Flag
+Guyana
+In 3 months
+? Capital Georgetown
+Guyana
+In 11 days
+Guyana Capital ?
+Capital Georgetown
+In 7 months
+? Location
+Paraguay
+In 7 months
+? Flag
+Paraguay
+In 4 months
+? Capital Asunción
+Paraguay
+In 3 months
+Paraguay Capital ?
+Capital Asunción
+In 10 months
+? Location
+Peru
+In 19 days
+? Flag
+Peru
+In 10 months
+? Capital Lima
+Peru
+In 11 months
+Peru Capital ?
+Capital Lima
+In 5 months
+? Location
+Suriname
+Tomorrow
+? Flag
+Suriname
+In 5 months
+? Capital Paramaribo
+Suriname
+In 7 months
+Suriname Capital ?
+Capital Paramaribo
+In 7 months
+? Location
+Uruguay
+In 6 months
+? Flag
+Uruguay
+In 10 months
+? Capital Montevideo
+Uruguay
+In 10 months
+Uruguay Capital ?
+Capital Montevideo
+In 5 months
+? Location
+Venezuela
+In 4 days
+? Flag
+Venezuela
+In 11 months
+? Capital Caracas
+Venezuela
+In 5 months
+Venezuela Capital ?
+Capital Caracas
+In 27 days
+? Location
+Cook Islands
+In 16 days
+? Flag
+Cook Islands
+In 2 days
+? Capital Avarua
+Cook Islands
+In 27 days
+Cook Islands Capital ?
+Capital Avarua
+In 23 days
+? Location
+Federated States of Micronesia
+In 4 months
+? Flag
+Federated States of Micronesia
+In a month
+? Capital Palikir
+Federated States of Micronesia
+In 5 months
+Federated States of Micronesia Capital ?
+Capital Palikir
+In 2 months
+? Location
+Guam Unincorporated territory of the United States.
+In 10 days
+? Flag
+Guam Unincorporated territory of the United States.
+In 5 months
+? Capital Hagåtña
+Guam Unincorporated territory of the United States.
+In 20 days
+Guam Unincorporated territory of the United States. Capital ?
+Capital Hagåtña
+In 17 days
+? Location
+Vanuatu
+In a month
+? Flag
+Vanuatu
+In 6 months
+? Capital Port Vila
+Vanuatu
+In 6 months
+Vanuatu Capital ?
+Capital Port Vila
+In 2 months
+? Location
+Canada
+In 3 months
+? Flag
+Canada
+In 4 months
+? Capital Ottawa
+Canada
+In 4 months
+Canada Capital ?
+Capital Ottawa
+In 3 months
+? Location
+United States of America
+In 3 months
+? Flag
+United States of America
+In 2 months
+? Capital Washington, D.C.
+United States of America
+In 1 year
+United States of America Capital ?
+Capital Washington, D.C.
+In 2 months
+? Location
+Mexico
+In 4 months
+? Flag
+Mexico
+In 5 months
+? Capital Mexico City
+Mexico
+In 5 months
+Mexico Capital ?
+Capital Mexico City
+In a month
+? Location
+Puerto Rico Unincorporated territory of the United States.
+In 5 days
+? Flag
+Puerto Rico Unincorporated territory of the United States. Flag similar to Cuba (red triangle, blue stripes).
+In 4 months
+? Capital San Juan
+Puerto Rico Unincorporated territory of the United States.
+In a month
+Puerto Rico Unincorporated territory of the United States. Capital ?
+Capital San Juan
+In 6 months
+? Location
+Cuba
+In 3 months
+? Flag
+Cuba Flag similar to Puerto Rico (blue triangle, red stripes).
+In 5 months
+? Capital Havana
+Cuba
+In 10 months
+Cuba Capital ?
+Capital Havana
+In a month
+? Location
+Dominican Republic
+In 10 days
+? Flag
+Dominican Republic
+In 1 year
+? Capital Santo Domingo
+Dominican Republic
+In 6 months
+Dominican Republic Capital ?
+Capital Santo Domingo
+In a month
+? Location
+Haiti
+In 5 months
+? Flag
+Haiti
+In 6 months
+? Capital Port-au-Prince
+Haiti
+In 5 months
+Haiti Capital ?
+Capital Port-au-Prince
+In a month
+? Location
+Jamaica
+In 7 months
+? Flag
+Jamaica
+In 5 months
+? Capital Kingston
+Jamaica
+In 10 months
+Jamaica Capital ?
+Capital Kingston
+In 8 months
+? Location
+Trinidad and Tobago
+In 6 months
+? Flag
+Trinidad and Tobago
+In 5 months
+? Capital Port of Spain
+Trinidad and Tobago
+In 5 months
+Trinidad and Tobago Capital ?
+Capital Port of Spain
+In a month
+? Location
+Bermuda Overseas territory of the United Kingdom.
+In 29 days
+? Location
+Guadeloupe Overseas department of France.
+In 30 days
+? Location
+The Bahamas
+In 2 months
+? Flag
+The Bahamas
+In 6 months
+? Capital Nassau
+The Bahamas
+In 11 months
+The Bahamas Capital ?
+Capital Nassau
+In a month
+? Location
+Barbados
+In 3 months
+? Flag
+Barbados
+In 6 months
+? Capital Bridgetown
+Barbados
+In 2 months
+Barbados Capital ?
+Capital Bridgetown
+In 9 days
+? Location
+Belize
+In 6 days
+? Flag
+Belize
+In 6 months
+? Capital Belmopan
+Belize
+In 6 months
+Belize Capital ?
+Capital Belmopan
+In 4 months
+? Location
+Costa Rica
+In 3 months
+? Flag
+Costa Rica
+In 6 months
+? Capital San José
+Costa Rica
+In a month
+Costa Rica Capital ?
+Capital San José
+In 18 days
+? Location
+El Salvador
+In 25 days
+? Flag
+El Salvador Flag similar to Nicaragua (different coat of arms, slightly lighter blue).
+In 5 months
+? Capital San Salvador
+El Salvador
+In 4 months
+El Salvador Capital ?
+Capital San Salvador
+In 5 months
+? Location
+Guatemala
+In 2 months
+? Flag
+Guatemala
+In 4 months
+? Capital Guatemala City
+Guatemala
+In 3 months
+Guatemala Capital ?
+Capital Guatemala City
+In 10 months
+? Location
+Honduras
+In 5 months
+? Flag
+Honduras
+In 6 months
+? Capital Tegucigalpa
+Honduras
+In 6 months
+Honduras Capital ?
+Capital Tegucigalpa
+In 11 months
+? Location
+Nicaragua
+In 4 days
+? Flag
+Nicaragua Flag similar to El Salvador (different coat of arms, slightly darker blue).
+In 11 months
+? Capital Managua
+Nicaragua
+In 3 months
+Nicaragua Capital ?
+Capital Managua
+In 4 months
+? Location
+Panama
+In 4 days
+? Flag
+Panama
+In 1 year
+? Capital Panama City
+Panama
+In 1 year
+Panama Capital ?
+Capital Panama City
+In a month
+? Location
+Antigua and Barbuda
+In 22 days
+? Flag
+Antigua and Barbuda
+In 12 days
+? Capital St. John's
+Antigua and Barbuda
+In 6 months
+Antigua and Barbuda Capital ?
+Capital St. John's
+In a month
+? Location
+Dominica
+In 2 months
+? Flag
+Dominica
+In 6 months
+? Capital Roseau
+Dominica
+In 7 months
+Dominica Capital ?
+Capital Roseau
+In 11 days
+? Location
+Saint Vincent and the Grenadines
+In 7 months
+? Flag
+Saint Vincent and the Grenadines
+In 25 days
+? Capital Kingstown
+Saint Vincent and the Grenadines
+In 7 months
+Saint Vincent and the Grenadines Capital ?
+Capital Kingstown
+In 5 months
+? Location
+Somalia
+In 15 days
+? Flag
+Somalia
+In 11 months
+? Capital Mogadishu
+Somalia
+In 11 months
+Somalia Capital ?
+Capital Mogadishu
+In 2 months
+? Location
+Zanzibar Semi-autonomous region of Tanzania.
+In 4 months
+? Location
+Ghana
+In 3 months
+? Flag
+Ghana Flag similar to Bolivia (coat of arms instead of star).
+In 6 months
+? Capital Accra
+Ghana
+In 6 months
+Ghana Capital ?
+Capital Accra
+In a month
+? Location
+Guinea
+In a month
+? Flag
+Guinea Flag similar to Mali (red and green flipped, slightly brighter green).
+In 5 months
+? Capital Conakry
+Guinea
+In 23 days
+Guinea Capital ?
+Capital Conakry
+In a month
+? Location
+New Zealand
+In 5 months
+? Flag
+New Zealand Flag similar to Australia (white stars, two more stars).
+In 11 months
+? Capital Wellington
+New Zealand
+In 10 months
+New Zealand Capital ?
+Capital Wellington
+In 5 months
+? Location
+French Polynesia Overseas territory of France.
+In 2 months
+? Flag
+French Polynesia Overseas territory of France.
+In 7 months
+? Capital Papeete
+French Polynesia Overseas territory of France.
+In 5 months
+French Polynesia Overseas territory of France. Capital ?
+Capital Papeete
+In 3 months
+? Location
+Philippines
+In 7 months
+? Flag
+Philippines
+In 6 months
+? Capital Manila
+Philippines
+In 8 months
+Philippines Capital ?
+Capital Manila
+In 3 months
+? Location
+Kosovo Partially recognised state claimed by Serbia.
+In 4 months
+? Flag
+Kosovo Partially recognised state claimed by Serbia.
+In 5 months
+? Capital Pristina
+Kosovo Partially recognised state claimed by Serbia.
+In 6 months
+Kosovo Partially recognised state claimed by Serbia. Capital ?
+Capital Pristina
+In 5 months
+? Location
+Libya
+In 6 months
+? Flag
+Libya
+In 5 months
+? Capital Tripoli
+Libya
+In 11 months
+Libya Capital ?
+Capital Tripoli
+In 2 months
+? Location
+Palau
+In 5 months
+? Flag
+Palau
+In 7 months
+? Capital Ngerulmud
+Palau
+In 6 months
+Palau Capital ?
+Capital Ngerulmud
+In 6 days
+? Location
+Saint Lucia
+In 5 months
+? Flag
+Saint Lucia
+In 6 months
+? Capital Castries
+Saint Lucia
+In 5 months
+Saint Lucia Capital ?
+Capital Castries
+In 7 months
+? Location
+Bali Island of Indonesia.
+In 19 days
+? Location
+Grenada
+In 3 days
+? Flag
+Grenada
+In 2 months
+? Capital St. George's
+Grenada
+In 11 days
+Grenada Capital ?
+Capital St. George's
+In 2 months
+? Location
+British Virgin Islands Overseas territory of the United Kingdom.
+In 3 days
+? Location
+Turks and Caicos Islands Overseas territory of the United Kingdom.
+In 12 days
+? Location
+Cayman Islands Overseas territory of the United Kingdom.
+In 21 days
+? Location
+Anguilla Overseas territory of the United Kingdom.
+In 5 months
+? Location
+Azores Autonomous region of Portugal.
+In 10 days
+? Location
+Curaçao Constituent country of the Kingdom of the Netherlands.
+In 3 months
+? Flag
+Curaçao Constituent country of the Kingdom of the Netherlands. Flag similar to Nauru (single star below yellow band).
+In 5 months
+? Capital Willemstad
+Curaçao Constituent country of the Kingdom of the Netherlands.
+In 6 months
+Curaçao Constituent country of the Kingdom of the Netherlands. Capital ?
+Capital Willemstad
+In 6 months
+? Location
+French Guiana Overseas department of France.
+In 5 months
+? Location
+Gibraltar Overseas territory of the United Kingdom.
+In 28 days
+? Location
+Guernsey Crown dependency of the United Kingdom.
+In 6 months
+? Location
+Isle of Man Crown dependency of the United Kingdom.
+In 6 months
+? Location
+Jersey Crown dependency of the United Kingdom.
+In 7 days
+? Location
+Kiribati
+In a month
+? Flag
+Kiribati
+In 16 days
+? Capital Tarawa
+Kiribati
+In 7 months
+Kiribati Capital ?
+Capital Tarawa
+In 9 days
+? Location
+Macau Special Administrative Region of China.
+In 7 months
+? Flag
+Macau Special Administrative Region of China.
+In 10 days
+? Location
+Madeira Autonomous region of Portugal.
+In 21 days
+? Location
+Marshall Islands
+In 4 months
+? Flag
+Marshall Islands
+In 3 months
+? Capital Majuro
+Marshall Islands
+In 6 months
+Marshall Islands Capital ?
+Capital Majuro
+In a month
+? Location
+Nauru
+In 22 days
+? Flag
+Nauru Flag similar to Curaçao (two stars in top-left corner).
+In 6 months
+? Capital Yaren
+Nauru Nauru has no official capital; the Yaren District is the de facto capital.
+In a month
+Nauru Capital ?
+Yaren Nauru has no official capital; the Yaren District is the de facto capital.
+In 2 months
+? Location
+New Caledonia Overseas territory of France.
+In 6 months
+? Flag
+New Caledonia Overseas territory of France.
+In 6 months
+? Capital Nouméa
+New Caledonia Overseas territory of France.
+In 9 months
+New Caledonia Overseas territory of France. Capital ?
+Capital Nouméa
+In 5 months
+? Location
+Niue
+In 29 days
+? Flag
+Niue
+In 4 months
+? Capital Alofi
+Niue
+In 5 months
+Niue Capital ?
+Capital Alofi
+In 6 months
+? Location
+Northern Cyprus State recognised only by Turkey and claimed by Cyprus.
+In 6 months
+? Flag
+Northern Cyprus State recognised only by Turkey and claimed by Cyprus.
+In 7 months
+? Capital North Nicosia
+Northern Cyprus State recognised only by Turkey and claimed by Cyprus.
+In 10 months
+Northern Cyprus State recognised only by Turkey and claimed by Cyprus. Capital ?
+Capital North Nicosia
+In a month
+? Location
+Saint Kitts and Nevis
+In 16 days
+? Flag
+Saint Kitts and Nevis
+In 3 months
+? Capital Basseterre
+Saint Kitts and Nevis
+In 2 months
+Saint Kitts and Nevis Capital ?
+Capital Basseterre
+In a month
+? Location
+Samoa
+In 5 months
+? Flag
+Samoa
+In 5 months
+? Capital Apia
+Samoa
+In 6 months
+Samoa Capital ?
+Capital Apia
+In 13 days
+? Location
+Somaliland Independent state claimed by Somalia.
+In 25 days
+? Flag
+Somaliland Independent state claimed by Somalia.
+In a month
+? Capital Hargeisa
+Somaliland Independent state claimed by Somalia.
+In a month
+Somaliland Independent state claimed by Somalia. Capital ?
+Capital Hargeisa
+In 2 months
+? Location
+South Sudan
+In 6 months
+? Flag
+South Sudan
+In 6 months
+? Capital Juba
+South Sudan
+In 6 months
+South Sudan Capital ?
+Capital Juba
+In a month
+? Location
+Tuvalu
+In 5 months
+? Flag
+Tuvalu
+In 5 months
+? Capital Funafuti
+Tuvalu
+In 14 days
+Tuvalu Capital ?
+Capital Funafuti
+In 2 months
+? Location
+United States Virgin Islands Unincorporated territory of the United States.
+In 2 months
+? Flag
+United States Virgin Islands Unincorporated territory of the United States.
+In 11 months
+? Capital Charlotte Amalie
+United States Virgin Islands Unincorporated territory of the United States.
+In 9 days
+United States Virgin Islands Unincorporated territory of the United States. Capital ?
+Charlotte Amalie
+In 6 months
+? Location
+Åland Islands Autonomous region of Finland.
+In 5 months
+? Flag
+Åland Islands Autonomous region of Finland.
+In 16 days
+? Capital Mariehamn
+Åland Islands Autonomous region of Finland.
+In a month
+Åland Islands Autonomous region of Finland. Capital ?
+Capital Mariehamn
+In 12 days
+? Location
+South Ossetia Independent state claimed by Georgia.
+In 5 months
+? Flag
+South Ossetia Independent state claimed by Georgia.
+In a month
+? Capital Tskhinvali
+South Ossetia Independent state claimed by Georgia.
+In 24 days
+South Ossetia Independent state claimed by Georgia. Capital ?
+Capital Tskhinvali
+In 14 days
+? Location
+American Samoa Unincorporated territory of the United States.
+In a month
+? Location
+Northern Mariana Islands Unincorporated territory of the United States.
+In 22 days
+? Location
+Aruba Constituent country of the Kingdom of the Netherlands.
+In a month
+? Flag
+Aruba Constituent country of the Kingdom of the Netherlands.
+In a month
+? Capital Oranjestad
+Aruba Constituent country of the Kingdom of the Netherlands.
+In 7 months
+Aruba Constituent country of the Kingdom of the Netherlands. Capital ?
+Capital Oranjestad
+In 29 days
+? Location
+Abkhazia Independent state claimed by Georgia.
+In 6 months
+? Flag
+Abkhazia Independent state claimed by Georgia.
+In 5 months
+? Capital Sukhumi
+Abkhazia Independent state claimed by Georgia.
+In 3 months
+Abkhazia Independent state claimed by Georgia. Capital ?
+Capital Sukhumi
+In 6 months
+? Location
+Sint Maarten Constituent country of the Kingdom of the Netherlands.
+In 3 months
+? Location
+Republic of Artsakh Independent state claimed by Azerbaijan, formerly known as Nagorno-Karabakh.
+In 7 months
+? Flag
+Republic of Artsakh Independent state claimed by Azerbaijan, formerly known as Nagorno-Karabakh.
+In 4 months
+? Capital Stepanakert
+Republic of Artsakh Independent state claimed by Azerbaijan, formerly known as Nagorno-Karabakh.
+In 14 days
+Republic of Artsakh Independent state claimed by Azerbaijan, formerly known as Nagorno-Karabakh. Capital ?
+Capital Stepanakert
+In 12 days
+? Location
+Tonga
+In a month
+? Flag
+Tonga
+In 8 months
+? Capital Nukuʻalofa
+Tonga
+In 28 days
+Tonga Capital ?
+Capital Nukuʻalofa
+In 6 months
+? Location
+Transnistria Independent state claimed by Moldova.
+In 6 months
+? Flag
+Transnistria Independent state claimed by Moldova.
+In 6 months
+? Capital Tiraspol
+Transnistria Independent state claimed by Moldova.
+In 6 months
+Transnistria Independent state claimed by Moldova. Capital ?
+Capital Tiraspol
+In 11 months
+? Location
+Sardinia Autonomous region of Italy.
+In 5 months
+? Location
+Kaliningrad Oblast Oblast (administrative region) of the Russian Federation.
+In 7 months
+? Location
+Martinique Overseas department of France.
+In 16 days
+? Location
+Java Island of Indonesia.
+In 28 days
+? Location
+Corsica Region of France.
+In 2 days
+? Capital Brussels Hint: Not a sovereign country
+European Union Brussels is the seat of the executive branch, but the European Union has institutions in other European cities.
+In 6 months
+European Union Capital ?
+Capital Brussels Brussels is the seat of the executive branch, but the European Union has institutions in other European cities.
+In 11 months
+? Location
+European Union
+In 6 months
+? Flag
+European Union
+In 4 months
+? Location
+Gulf of Mexico
+In 6 months
+? Location
+Philippine Sea
+In 6 months
+? Location
+Southern Ocean
+In 5 months
+? Location
+Gulf of Thailand Also known as the Gulf of Siam.
+In 3 days
+? Location
+Micronesia Subregion of Oceania comprising thousands of small islands in the western Pacific Ocean.
+In 5 months
+? Location
+Pacific Ocean
+In 5 months
+? Location
+Atlantic Ocean
+In 4 months
+? Location
+Indian Ocean
+In 6 months
+? Location
+Arctic Ocean
+In 6 months
+? Location
+Hudson Bay
+In 4 days
+? Location
+Labrador Sea
+In 16 days
+? Location
+White Sea
+In 6 months
+? Location
+Denmark Strait
+In 26 days
+? Location
+Norwegian Sea
+In 9 days
+? Location
+Baltic Sea
+In 9 days
+? Location
+Celtic Sea
+In 11 months
+? Location
+English Channel
+In 6 months
+? Location
+Adriatic Sea
+In 6 months
+? Location
+Bay of Biscay
+In 7 months
+? Location
+Black Sea
+In 6 months
+? Location
+Aegean Sea
+In 5 months
+? Location
+Balkan Peninsula
+In 6 months
+? Location
+Caspian Sea
+In 4 months
+? Location
+Mediterranean Sea
+In 3 months
+? Location
+East Siberian Sea
+In 5 months
+? Location
+Bering Strait
+In a month
+? Location
+Arabian Sea
+In 6 months
+? Location
+Red Sea
+In 7 months
+? Location
+Dead Sea
+In 6 months
+? Location
+Bay of Bengal
+In 27 days
+? Location
+Sea of Japan A naming dispute exists between the sea's bordering countries, with South Korea notably supporting the name East Sea.
+In 17 days
+? Location
+Yellow Sea
+In 27 days
+? Location
+Coral Sea
+In 5 months
+? Location
+South China Sea
+In 6 months
+? Location
+Tasman Sea
+In 27 days
+? Location
+Gulf of Carpentaria
+In 7 months
+? Location
+Aral Sea
+In 5 days
+? Location
+Persian Gulf
+In 5 months
+? Location
+Caribbean Sea
+In 2 days
+? Location
+Gulf of California Also known as the Sea of Cortez.
+In 30 days
+? Location
+Polynesia Subregion of Oceania comprising thousands of small islands in the central and southern Pacific Ocean.
+In 11 days
+? Location
+Melanesia Subregion of Oceania, which includes the four countries of Vanuatu, the Solomon Islands, Fiji, and Papua New Guinea.
+In 11 months
+? Location
+Scandinavia Historical and cultural region in Northern Europe, which includes the countries of Denmark, Norway and Sweden, and sometimes Finland and Iceland.
+In a month
+? Location
+Sea of Galilee
+In 2 days
+? Location
+Sumatra Island of Indonesia.
+In 7 months
+? Location
+Sicily Autonomous region of Italy.
+In 2 days
+? Location
+Mayotte Overseas department of France.
+In a month
+? Location
+Réunion Overseas department of France.
+In 6 months
+? Location
+Falkland Islands Overseas territory of the United Kingdom.
+In 3 months
+? Location
+Europe
+In 4 months
+? Location
+North America
+In 4 months
+? Location
+South America
+In 5 months
+? Location
+Asia
+In 5 months
+? Location
+Africa
+In a month
+? Location
+Oceania World region covering the Australian continent and most of the islands in the Pacific Ocean.
+In 4 months
+? Location
+Antarctica
+In 11 months
+? Location
+Saint Martin Overseas territory of France.
+In 11 months
+? Location
+Wallis and Futuna Overseas territory of France.
+In 8 months
+? Location
+Akrotiri and Dhekelia Overseas territory of the United Kingdom.
+In 5 months
+? Location
+Svalbard Unincorporated internal area of Norway.
+In 4 months
+? Location
+Hawaii State of the United States.
+In 4 months
+? Location
+Alaska State of the United States.
+In a month
+? Location
+Bougainville Autonomous region of Papua New Guinea.
+In 3 months
+? Location
+Jeju Autonomous province of South Korea.

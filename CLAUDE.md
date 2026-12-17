@@ -38,10 +38,31 @@ Decks converted to this format:
 
 ### Image decks (4-column format)
 
-Decks built around the "Trivia Master" note type's Image field use 4 columns instead of the usual 3: `ID,Front,Image,Back`. The Image column holds a bare `<img src="filename.png">` tag referencing a file in the deck's `images/<deck_name>/` folder (filenames in lowercase snake_case). Front holds the deck-name header text (no inline content needed since the image itself is the prompt); Back is the clean answer. These decks are hand-written directly into `anki_decks/` rather than produced from a Noji export, since Noji exports don't carry image references.
+Decks built around the "Trivia Master" note type's Image field use 4 columns instead of the usual 3: `ID,Front,Image,Back`. The Image column holds a bare `<img src="filename.png">` tag referencing a file in the top-level `images/<deck_name>/` folder (filenames in lowercase snake_case). Front holds the deck-name header text (no inline content needed since the image itself is the prompt); Back is the clean answer. These decks are hand-written directly into `anki_decks/` rather than produced from a Noji export, since Noji exports don't carry image references.
 
 Decks using this format:
 - `canadian_provinces_and_territories.csv`
+- `us_presidents_portraits.csv`
+- `us_state_flags.csv`
+
+#### Sourcing images from Wikipedia/Wikimedia Commons
+
+For state flags, country flags, portraits, etc., images can be downloaded via API rather than manually:
+
+1. **Wikipedia pageimages API** (works for most): `https://en.wikipedia.org/w/api.php?action=query&prop=pageimages&titles=Flag+of+Alabama&pithumbsize=400&format=json&pilicense=any` — returns a thumbnail URL. Rate limit: need ~2–5s between requests to avoid 429s.
+
+2. **Wikimedia Commons imageinfo API** (better for disambiguation cases): `https://commons.wikimedia.org/w/api.php?action=query&titles=File:Flag_of_Alabama.svg&prop=imageinfo&iiprop=url&iiurlwidth=400&format=json` — same rate limits.
+
+3. **Wikipedia REST API** (separate rate limit, good fallback): `https://en.wikipedia.org/api/rest_v1/page/summary/Flag_of_Virginia` — returns `originalimage.source` as a usable direct download URL via `thumb.wikimedia.org`.
+
+**Disambiguation gotchas** — some article titles need qualifiers:
+- Georgia → `Flag of Georgia (U.S. state)`
+- New Hampshire → `Flag of New Hampshire` (bare title works via Commons)
+- New York → `Flag of New York (state)`
+- Washington (state) → `Flag of Washington (state)`
+- Washington DC → `Flag of Washington, D.C.`
+
+**Direct thumbnail URLs**: `https://upload.wikimedia.org/wikipedia/commons/thumb/[a]/[ab]/[Filename.svg]/320px-[Filename.svg].png` where `[a]`/`[ab]` are the first 1–2 chars of `md5(filename)`. Only specific widths are allowed (not arbitrary); if you get a 400, use `thumb.wikimedia.org` via the REST API instead.
 
 ### Examples by deck
 
@@ -60,3 +81,6 @@ Decks using this format:
 | EU/NATO Nations | `EU: 1993` / `EU Member: Germany` | clean year or country |
 | SNL Five Timers | `SNL Hosting: 5 Times\n2008–2021` | clean name |
 | Canadian Provinces and Territories | `Canadian Provinces & Territories` + `<img src="alberta.png">` (Image column) | `Alberta` |
+| US State Flags | `US State Flags` + `<img src="alabama.png">` (Image column) | `Alabama` |
+| US Presidents Portraits | `US Presidents Portraits` + `<img src="george_washington.jpg">` (Image column) | `George Washington\n1st · 1789-1797` |
+| US State Postal Codes | `US State Postal Codes\nAlabama` / `US State Postal Codes\nAL` | `AL` / `Alabama` |
