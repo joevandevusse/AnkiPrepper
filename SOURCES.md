@@ -2,6 +2,9 @@
 
 Links to reference pages used to build or update decks.
 
+## World Flags
+- [Flag of [Country] — Wikipedia](https://en.wikipedia.org/wiki/Flag_of_Afghanistan) — flag images sourced via Wikipedia/Wikimedia Commons pageimages API (Dec 2026); 222 entries from ultimate_geography v4.1
+
 ## US State Flags
 - [Flag of [State] — Wikipedia](https://en.wikipedia.org/wiki/Flag_of_Alabama) — flag images sourced via Wikipedia/Wikimedia Commons pageimages API (Dec 2026)
 
