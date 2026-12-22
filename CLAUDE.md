@@ -36,14 +36,28 @@ Front: Oscar Best Pictures    Back: 2007
 Decks converted to this format:
 - `oscar_best_pictures.csv`
 
-### Image decks (4-column format)
+### Image decks
 
-Decks built around the "Trivia Master" note type's Image field use 4 columns instead of the usual 3: `ID,Front,Image,Back`. The Image column holds a bare `<img src="filename.png">` tag referencing a file in the top-level `images/<deck_name>/` folder (filenames in lowercase snake_case). Front holds the deck-name header text (no inline content needed since the image itself is the prompt); Back is the clean answer. These decks are hand-written directly into `anki_decks/` rather than produced from a Noji export, since Noji exports don't carry image references.
+Two image formats depending on whether the image is the question or the answer reference:
+
+#### Front image (4-column): `ID,Front,Image,Back`
+
+The image IS the question — the learner sees it and must name something. Front holds the deck-name header text; Image holds the `<img>` tag; Back is the clean answer. Image files live in `images/<deck_name>/` (lowercase snake_case filenames).
 
 Decks using this format:
 - `canadian_provinces_and_territories.csv`
 - `us_presidents_portraits.csv`
 - `us_state_flags.csv`
+- `us_state_locations.csv` — blank US map with one state highlighted; answer is the state name
+- `world_flags.csv`
+
+#### Back image (5-column): `ID,Front,,Back,BackImage`
+
+The text IS the question — the learner reads the front, recalls the answer, then flips to see both the text answer and the image for confirmation. The third column is empty. Image files reuse the same `images/<deck_name>/` folder.
+
+Decks using this format:
+- `country_borders.csv` — labeled country map on back (labels needed; country shapes are hard to identify)
+- `us_state_borders.csv` — location map on back (no labels needed; US state shapes are recognizable)
 
 #### Sourcing images from Wikipedia/Wikimedia Commons
 
@@ -84,3 +98,5 @@ For state flags, country flags, portraits, etc., images can be downloaded via AP
 | US State Flags | `US State Flags` + `<img src="alabama.png">` (Image column) | `Alabama` |
 | US Presidents Portraits | `US Presidents Portraits` + `<img src="george_washington.jpg">` (Image column) | `George Washington\n1st · 1789-1797` |
 | US State Postal Codes | `US State Postal Codes\nAlabama` / `US State Postal Codes\nAL` | `AL` / `Alabama` |
+| US State Locations | `US State Locations` + `<img src="alabama_location.png">` (Image column, front) | `Alabama` |
+| US State Borders | `US State Borders<br>Alabama (4)` + back image `alabama_location.png` | `Florida, Georgia, Mississippi, Tennessee` |
