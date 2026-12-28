@@ -45,8 +45,15 @@ Examples: `country_borders.csv`
 
 After adding new image decks, copy all images to Anki's media folder:
 
+Desktop:
 ```sh
 cp /Users/apple/Documents/Development/Anki/AnkiPrepper/images/*/* \
+   "$HOME/Library/Application Support/Anki2/Joe Vande Vusse/collection.media/"
+```
+
+Laptop:
+```sh
+cp /Users/joevandevusse/Documents/Development/Trivia/AnkiPrepper/images/*/* \
    "$HOME/Library/Application Support/Anki2/Joe Vande Vusse/collection.media/"
 ```
 
