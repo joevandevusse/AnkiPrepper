@@ -43,19 +43,21 @@ Examples: `country_borders.csv`
 
 ## Copying images to Anki
 
-After adding new image decks, copy all images to Anki's media folder:
+After adding new image decks, copy all images to Anki's media folder. Use `-X` (skip extended attributes/ACLs) — without it, `cp` can silently fail to copy file *contents* when the destination rejects extended attributes, leaving stale or empty (0-byte) files with no error.
 
 Desktop:
 ```sh
-cp /Users/apple/Documents/Development/Anki/AnkiPrepper/images/*/* \
+cp -X /Users/apple/Documents/Development/Anki/AnkiPrepper/images/*/* \
    "$HOME/Library/Application Support/Anki2/Joe Vande Vusse/collection.media/"
 ```
 
 Laptop:
 ```sh
-cp /Users/joevandevusse/Documents/Development/Trivia/AnkiPrepper/images/*/* \
+cp -X /Users/joevandevusse/Documents/Development/Trivia/AnkiPrepper/images/*/* \
    "$HOME/Library/Application Support/Anki2/Joe Vande Vusse/collection.media/"
 ```
+
+After copying, worth spot-checking a few file sizes match between source and destination — the exit code alone isn't reliable proof the copy succeeded.
 
 ## Requirements
 
