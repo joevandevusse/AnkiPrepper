@@ -1,0 +1,75 @@
+file,anki_name,cards,entries,format,bidirectional,coverage,notes
+albums.csv,Album Years,266,133,3col,Y,133 notable albums,artist (year) ↔ album title
+australian_capitals.csv,Australian Capitals,16,8,3col,Y,8 Australian states/territories,state ↔ capital
+best_selling_albums__reported_.csv,Best Selling Albums (Reported Sales),20,10,3col,Y,#1–#10 best-selling albums,rank/artist/year ↔ title
+billboard_year_end_pop.csv,,52,26,3col,Y,2000–2025,year ↔ song · artist
+british_monarchs.csv,British Monarchs,26,13,3col,Y,1820–2022,reign ↔ monarch name
+broadway_show_runs.csv,Broadway Show Runs,40,20,3col,Y,Top 20 longest-running shows,rank/count/dates ↔ show title
+canadian_capitals_and_cities.csv,Canadian Capitals & Cities,110,55,3col,Y,13 provinces/territories,multiple card types per entry (capital + largest city)
+canadian_provinces_and_territories.csv,Canadian Provinces & Territories,13,13,4col-front-image,N,13 provinces/territories,flag/shape image ↔ name
+chemical_elements_redux.csv,Chemical Elements,236,118,3col,Y,All 118 elements,symbol + number ↔ name
+classical_music.csv,Classical Music,62,31,3col,Y,31 classical works,composer (year) ↔ work title
+constitutional_amendments.csv,US Constitutional Amendments,54,27,3col,Y,27 amendments (1st–27th),number ↔ description
+country_borders.csv,Country Borders,155,155,5col-back-image,N,155 countries,country + neighbor list → labeled map on back
+emmy_best_comedies.csv,Emmy Best Comedies,74,37,3col,Y,1990–2026,year ↔ show title
+emmy_best_dramas.csv,Emmy Best Dramas,80,40,3col,Y,1987–2026,year ↔ show title
+eu_nations.csv,Organizations - EU Nations,56,28,3col,Y,1952–2013 (27 current members),member ↔ join year
+famous_people_lifespans.csv,Famous People Lifespans,43,43,3col,N,43 notable figures,person → lifespan
+franchise_movies.csv,Franchise Movie Years,152,76,3col,Y,Multiple franchises,franchise entry/count (year) ↔ title
+grammy_albums_of_the_year.csv,Grammy Albums of the Year,74,37,3col,Y,1989–2026,year ↔ album · artist
+grammy_best_alternative_music_albums.csv,,72,36,3col,Y,1991–2026,year ↔ album · artist
+grammy_best_rock_albums.csv,Grammy Best Rock Albums,64,32,3col,Y,1995–2026,year ↔ album · artist
+heisman_winners.csv,Heisman Trophy Winners,54,27,3col,Y,2000–2026,year ↔ winner · school (2/2 format for repeat winners)
+highest_grossing_movies.csv,Highest Grossing Movies by Year,108,54,3col,Y,1915–2025,pre-1977 entries are all-time worldwide record holders
+largest_countries_by_area.csv,Largest Countries by Area,40,20,3col,Y,#1–#20 by area,country [Area] ↔ rank · sq mi
+latitude_and_longitude.csv,Latitude & Longitude,196,98,3col,Y,98 countries,separate card per coordinate type (lat vs lon)
+literature.csv,Literature,212,106,3col,Y,106 notable works,author ↔ title
+monopoly.csv,Monopoly,64,32,3col,Y,32 Monopoly properties,property ↔ color group + price
+most_populous_countries.csv,Most Populous Countries,40,20,3col,Y,#1–#20 by population,country [Population] ↔ rank · count
+mythology.csv,Mythology,34,17,3col,Y,17 Greek/Roman deity pairs,deity name ↔ Greek + Roman equivalent
+nato_nations.csv,Organizations - NATO Nations,64,32,3col,Y,1949–2024 (32 members),member ↔ join year
+nato_phonetic_alphabet.csv,NATO Phonetic Alphabet,26,26,3col,N,26 letters (A–Z),letter → phonetic word
+nba_champions.csv,NBA Champions,72,36,3col,Y,1991–2026,year ↔ team · MVP
+nba_mvps.csv,NBA MVPs,62,31,3col,Y,1996–2026,year ↔ player · team
+nfl_mvps_ap_.csv,NFL MVPs (AP),66,33,3col,Y,1995–2025 (AP Award),year ↔ player · team
+nfl_super_bowl_winners.csv,NFL Super Bowl Winners,76,38,3col,Y,1989–2026,year ↔ winner · MVP
+olympic_host_cities.csv,Olympic Host Cities,118,59,3col,Y,1896–2034 (Summer + Winter),year ↔ city + country
+operas.csv,Operas,68,34,3col,Y,34 notable operas,composer ↔ opera title
+oscar_best_actors.csv,Oscar Best Actors,112,56,3col,Y,1970–2025,year ↔ actor · film
+oscar_best_actresses.csv,Oscar Best Actresses,112,56,3col,Y,1970–2025,year ↔ actress · film
+oscar_best_directors.csv,Oscar Best Directors,92,46,3col,Y,1980–2025,year ↔ director · film
+oscar_best_pictures.csv,Oscar Best Pictures,152,76,3col,Y,1950–2025,year ↔ film title
+oscar_best_supporting_actors.csv,,22,11,3col,Y,2015–2025,year ↔ actor · film
+oscar_best_supporting_actresses.csv,,22,11,3col,Y,2015–2025,year ↔ actress · film
+paintings.csv,Paintings,104,104,4col-front-image,N,104 notable paintings,image ↔ title + artist + year
+people_magazine_sexiest_man_alive.csv,People Magazine Sexiest Man Alive,82,41,3col,Y,1985–2025,year ↔ name
+periodic_table.csv,Periodic Table,40,20,3col,Y,20 selected elements,symbol ↔ name (subset; see chemical_elements_redux for all 118)
+presidents_affiliations_birthplaces.csv,US Presidents Affiliations & Birthplaces,92,46,3col,Y,46 presidents (1789–present),president ↔ state affiliation + birthplace
+shakespeare_works.csv,Shakespeare Works Years,78,39,3col,Y,39 works,category/order ↔ title
+snl_cast_member_tenures.csv,SNL Cast Member Tenures,114,57,3col,Y,57 cast members,cast member ↔ tenure years
+snl_host_five_timers.csv,SNL Host Five Timers,54,27,3col,Y,1975–2018 (5-time+ hosts),host ↔ number of times + date range
+un_secretaries_general.csv,UN Secretaries-General,18,9,3col,Y,1946–2017 (9 SGs),year ↔ name · country
+us_city_populations.csv,US City Populations (2025),249,,3col,Y,~125 cities,odd row count — some asymmetric entries
+us_largest_cities__land_area_.csv,US Largest Cities by Land Area,40,20,3col,Y,#1–#20 by land area,city ↔ rank · sq mi
+us_last_names.csv,Most Common US Last Names,100,50,3col,Y,Top 50 US surnames,rank ↔ name
+us_most_populous_cities__2020_census_.csv,US Most Populous Cities (2020 Census),44,22,3col,Y,#1–#22 (2020 Census),city ↔ rank · population
+us_most_populous_cities__2025_.csv,US Most Populous Cities (2025 Estimate),44,22,3col,Y,#1–#22 (2025 estimate),city ↔ rank · population
+us_national_parks.csv,US National Parks,63,,3col,Y,63 national parks,odd row count — some asymmetric entries
+us_presidents_numbers.csv,US Presidents Numbers,94,47,3col,Y,47 presidents (1–47),president ↔ number + dates
+us_presidents_party.csv,US Presidents Parties,45,45,3col,N,45 presidents,president → party
+us_presidents_portraits.csv,US Presidents Portraits,45,45,4col-front-image,N,45 presidents,portrait image ↔ name + number + dates
+us_state_and_territory_capitals.csv,US State & Territory Capitals,110,55,3col,Y,50 states + DC + territories,state/territory ↔ capital
+us_state_borders.csv,US State Borders,51,51,5col-back-image,N,50 states + DC,state name + border list → location map on back
+us_state_flags.csv,US State Flags,51,51,4col-front-image,N,50 states + DC,flag image ↔ state name
+us_state_locations.csv,US State Locations,51,51,4col-front-image,N,50 states + DC,highlighted US map ↔ state name
+us_state_nicknames.csv,US State Nicknames,100,50,3col,Y,50 states,state ↔ nickname(s) (some states have multiple)
+us_state_postal_codes.csv,US State Postal Codes,102,51,3col,Y,50 states + DC,state ↔ 2-letter code
+us_states___population_ec_votes.csv,US State Populations & Electoral College Votes,100,50,3col,Y,50 states,state ↔ rank + population + electoral votes
+us_states_by_total_area.csv,US State Total Areas,100,50,3col,Y,50 states,state ↔ rank + area
+vice_presidents.csv,Vice Presidents,112,56,3col,Y,1801–2025 (45 VPs),president ↔ VP (some presidents have multiple terms covered)
+world_cup.csv,World Cups - Men's,46,23,3col,Y,1930–2026 (23 tournaments),year ↔ winner · opponent · score
+womens_world_cup.csv,World Cups - Women's,18,9,3col,Y,1991–2023 (9 tournaments),year ↔ winner · opponent · score
+world_capitals.csv,World Capitals,410,205,3col,Y,~205 countries/territories,country ↔ capital
+world_flags.csv,World Flags,222,222,4col-front-image,N,222 flags (Noji geography deck),flag image ↔ country/territory name
+world_locations.csv,World Locations,217,217,4col-front-image,N,217/311 Noji geography entries,orthographic globe map ↔ country/territory name; 94 entries still pending (see WORLD_LOCATIONS_STATUS.md)
+TOTAL,,6473,3592,,,,,
